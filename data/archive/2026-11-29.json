@@ -1,0 +1,212 @@
+{
+  "date": "2026-11-29",
+  "mode": "llm",
+  "candidates": 72,
+  "overview": [
+    "[国内] 荣耀 X90 Pro Max 三证齐全，预计下月发布，支持 90W 快充和 13300mAh 大电池。",
+    "[国内] 华为星芒 OSTA O1 Pro 首销 3 天激活约 4700 台，定位 AI 为生的鸿蒙手机。",
+    "[国内] 联想来酷外骨骼机器人行者 ONE 开售，1.8kg 镁合金机身，定位老年人助行。",
+    "[国外] Samsung 将于 CES 2027 首秀自研人形机器人，主打进厂打工能力。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "三星自研人形机器人 CES 2027 首秀",
+          "summary": "三星将在 CES 2027 展示自主研发的人形机器人，定位进厂打工，展示机器人体验业务的最新进展。",
+          "link": "https://www.ithome.com/1/034/056.htm",
+          "comment": "机器人业务或为三星打开工业自动化新市场。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "联想来酷外骨骼机器人 行者 ONE 开售",
+          "summary": "联想推出穿戴式外骨骼机器人，1.8kg 镁合金机身，售价 6999 元，面向老人助行和户外徒步。",
+          "link": "https://www.ithome.com/1/034/015.htm",
+          "comment": "国内首批面向消费级的外骨骼产品，具备市场先发优势。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "浙江大学脑机接口系统 DeepAxtiv 用于难治性抑郁症治疗",
+          "summary": "浙江大学联合多家单位发布侵入式脑机接口系统 DeepAxtiv，针对约 3000 万难治性抑郁症患者提供精准治疗方案。",
+          "link": "https://www.ithome.com/1/034/010.htm",
+          "comment": "AI+脑机接口的跨界创新，潜在医疗AI硬件赛道突破口。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "XREAL AURA Android XR 头显评测",
+          "summary": "XREAL AURA 被评为目前最好的 Android XR 头显，适合重度沉浸用户，提供高分辨率和低延迟体验。",
+          "link": "https://www.androidauthority.com/xreal-aura-review-3739471/",
+          "comment": "AR/VR 生态仍在快速迭代，值得关注其生态链布局。",
+          "source": "androidauthority",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "荣耀 X90 Pro Max 三证齐全即将发布",
+          "summary": "荣耀 X90 Pro Max 已完成三证，配备 90W 快充、13300mAh 电池，支持 N79 频段，预计下月正式发布。",
+          "link": "https://www.ithome.com/1/034/008.htm",
+          "comment": "大容量电池与高功率快充是其差异化卖点。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为星芒 OSTA O1 Pro 首销激活约 4700 台",
+          "summary": "华为首款 AI 为生的鸿蒙手机 OSTA O1 Pro 已上市，国补后售价 4999 元起，首日激活量约 4700 台。",
+          "link": "https://www.ithome.com/1/034/026.htm",
+          "comment": "AI 原生系统是华为差异化竞争的核心。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy S27 将保留 30+ AI 功能",
+          "summary": "One UI 9.5 beta 将绑定超过三十项 AI 功能，这些功能在 S26 上不可用，提升 AI 体验。",
+          "link": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+          "comment": "AI 功能堆砌是三星提升高端手机差异化的关键。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy Z Fold 8 黑五最低降价 $450",
+          "summary": "Black Friday 期间，Galaxy Z Fold 8 价格最低降至 $450，定位高端折叠旗舰，吸引预算敏感的折叠用户。",
+          "link": "https://9to5google.com/2026/11/27/black-friday-deals-fold-8-echo-smart-display-pixel-watch-5/",
+          "comment": "折叠屏降价有望刺激销量回暖。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy S26 Ultra 512GB 促销降 $450",
+          "summary": "Amazon 上 Samsung Galaxy S26 Ultra 512GB 版本降价 $450，售价 $1,149.99，配备 200MP 摄像头和 S Pen。",
+          "link": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
+          "comment": "高配旗舰降价有助于清库存并提升性价比。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Tab S11 黑五特价降 $300",
+          "summary": "Black Friday 期间，Samsung Tab S11 价格下调 $300，低于原始上市价，定位中高端平板市场。",
+          "link": "https://9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026/",
+          "comment": "平板降价可抢占教育与企业市场份额。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "华为 MateBook Fold S 升级至 HarmonyOS 7.0.0.109SP29",
+          "summary": "华为为 MateBook Fold S 推送新系统，支持 AI 创作、GIF 上传及 Linux 环境运行。",
+          "link": "https://www.ithome.com/1/034/014.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "三星自研人形机器人 CES 2027 首秀",
+      "summary": "三星将在 CES 2027 展示自主研发的人形机器人，定位进厂打工，展示机器人体验业务的最新进展。",
+      "link": "https://www.ithome.com/1/034/056.htm",
+      "comment": "机器人业务或为三星打开工业自动化新市场。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "联想来酷外骨骼机器人 行者 ONE 开售",
+      "summary": "联想推出穿戴式外骨骼机器人，1.8kg 镁合金机身，售价 6999 元，面向老人助行和户外徒步。",
+      "link": "https://www.ithome.com/1/034/015.htm",
+      "comment": "国内首批面向消费级的外骨骼产品，具备市场先发优势。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "浙江大学脑机接口系统 DeepAxtiv 用于难治性抑郁症治疗",
+      "summary": "浙江大学联合多家单位发布侵入式脑机接口系统 DeepAxtiv，针对约 3000 万难治性抑郁症患者提供精准治疗方案。",
+      "link": "https://www.ithome.com/1/034/010.htm",
+      "comment": "AI+脑机接口的跨界创新，潜在医疗AI硬件赛道突破口。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "XREAL AURA Android XR 头显评测",
+      "summary": "XREAL AURA 被评为目前最好的 Android XR 头显，适合重度沉浸用户，提供高分辨率和低延迟体验。",
+      "link": "https://www.androidauthority.com/xreal-aura-review-3739471/",
+      "comment": "AR/VR 生态仍在快速迭代，值得关注其生态链布局。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "荣耀 X90 Pro Max 三证齐全即将发布",
+      "summary": "荣耀 X90 Pro Max 已完成三证，配备 90W 快充、13300mAh 电池，支持 N79 频段，预计下月正式发布。",
+      "link": "https://www.ithome.com/1/034/008.htm",
+      "comment": "大容量电池与高功率快充是其差异化卖点。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为星芒 OSTA O1 Pro 首销激活约 4700 台",
+      "summary": "华为首款 AI 为生的鸿蒙手机 OSTA O1 Pro 已上市，国补后售价 4999 元起，首日激活量约 4700 台。",
+      "link": "https://www.ithome.com/1/034/026.htm",
+      "comment": "AI 原生系统是华为差异化竞争的核心。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy S27 将保留 30+ AI 功能",
+      "summary": "One UI 9.5 beta 将绑定超过三十项 AI 功能，这些功能在 S26 上不可用，提升 AI 体验。",
+      "link": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+      "comment": "AI 功能堆砌是三星提升高端手机差异化的关键。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy Z Fold 8 黑五最低降价 $450",
+      "summary": "Black Friday 期间，Galaxy Z Fold 8 价格最低降至 $450，定位高端折叠旗舰，吸引预算敏感的折叠用户。",
+      "link": "https://9to5google.com/2026/11/27/black-friday-deals-fold-8-echo-smart-display-pixel-watch-5/",
+      "comment": "折叠屏降价有望刺激销量回暖。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy S26 Ultra 512GB 促销降 $450",
+      "summary": "Amazon 上 Samsung Galaxy S26 Ultra 512GB 版本降价 $450，售价 $1,149.99，配备 200MP 摄像头和 S Pen。",
+      "link": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
+      "comment": "高配旗舰降价有助于清库存并提升性价比。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Tab S11 黑五特价降 $300",
+      "summary": "Black Friday 期间，Samsung Tab S11 价格下调 $300，低于原始上市价，定位中高端平板市场。",
+      "link": "https://9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026/",
+      "comment": "平板降价可抢占教育与企业市场份额。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "华为 MateBook Fold S 升级至 HarmonyOS 7.0.0.109SP29",
+      "summary": "华为为 MateBook Fold S 推送新系统，支持 AI 创作、GIF 上传及 Linux 环境运行。",
+      "link": "https://www.ithome.com/1/034/014.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 40.5
+}
