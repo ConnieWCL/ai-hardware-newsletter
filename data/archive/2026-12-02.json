@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-02",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] OPPO 笔记将于本月中旬登陆 Pad 5 Pro 与一加平板 3 Pro，提升平板生产力生态。",
+    "[国内] 华为 HarmonyOS 7 AI 快捷栏在折叠屏、平板上全量推送，增强 AI 场景入口。",
+    "[国内] 苹果数字车钥匙服务扩容，未来本田车主可用 iPhone 18 Pro 解锁车辆。",
+    "[国内] 三星 Exynos 2700 芯片 AI 算力提升约 35%，对比 2600 有显著进步。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Meta AI 眼镜与梅赛德斯-奔驰合作",
+          "summary": "Meta 与德国奔驰合作，将 AI 眼镜嵌入汽车，实现导航、通话等音频内容的无缝传输。",
+          "link": "https://www.ithome.com/1/035/348.htm",
+          "comment": "车载 AI 眼镜是智能驾驶交互的下一步，值得关注供应链机会。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Meta Muse Charm AI 硬件发布",
+          "summary": "Meta 推出外形类似拓麻歌子的 AI 硬件 Muse Charm，售价 299 美元，支持 AI 对话与内容生成。",
+          "link": "https://www.ithome.com/1/035/410.htm",
+          "comment": "入门级 AI 佩戴设备，可能打开消费级 AI 硬件市场。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Motorola Razr Flex 折叠手机泄漏",
+          "summary": "Motorola 新款 Razr Flex 折叠手机实机图曝光，采用与 Galaxy Z Fold 8 类似的折叠结构，几乎无折痕。",
+          "link": "https://9to5google.com/2026/11/30/motorolas-razr-flex-foldable-leaks-in-real-life-images-with-fold-8-shape-almost-no-crease/",
+          "comment": "折叠形态继续细分，供应链上可能出现新材料需求。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Nothing Ear (note) 配套 Essential 应用",
+          "summary": "Nothing 推出 Ear (note) 耳机的 Essential 应用，支持 AI 转录与 MCP 连接器，实现实时语音记录。",
+          "link": "https://www.ithome.com/1/035/342.htm",
+          "comment": "AI 录音功能在智能耳机中仍属创新点。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "OPPO 笔记升级计划覆盖 Pad 5 Pro 与一加平板 3 Pro",
+          "summary": "OPPO 在 OPPO Pad Air6 上的笔记功能即将登陆更多平板，提升跨设备笔记体验。",
+          "link": "https://www.ithome.com/1/035/333.htm",
+          "comment": "强化生态闭环，对平板生产力用户是利好。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为 HarmonyOS 7 AI 快捷栏在折叠屏、平板上全量推送",
+          "summary": "华为 AI 快捷栏默认位于桌面底部右侧，支持 8GB 机型的折叠屏与平板。",
+          "link": "https://www.ithome.com/1/035/336.htm",
+          "comment": "AI 场景入口下沉，提升系统黏性。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Google Tap to Share 扩展至部分 Xiaomi、OPPO、Motorola 机型",
+          "summary": "Tap to Share 新增对选定小米、OPPO、Motorola 手机的支持，实现跨平台照片快速分享。",
+          "link": "https://www.androidauthority.com/tap-to-share-expansion-3741891/",
+          "comment": "生态兼容性提升，间接带动 Android 设备互联需求。",
+          "source": "androidauthority",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "三星 Exynos 2700 AI 算力提升约 35%",
+          "summary": "基于 GeekBench 数据，Exynos 2700 在 AI 计算上比前代 2600 提升最高约 35%。",
+          "link": "https://www.ithome.com/1/035/394.htm",
+          "comment": "AI 加速器提升，为高性能移动 AI 场景提供支撑。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "苹果数字车钥匙服务扩容至本田",
+          "summary": "通过 iPhone 18 Pro 等设备，用户可在 Apple Wallet 中解锁本田汽车。",
+          "link": "https://www.ithome.com/1/035/400.htm",
+          "comment": "车钥匙数字化进一步渗透，车载系统供应链值得关注。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Nvidia 与 SpaceX 合作发布 Kyber Galaxy 太空计算系统",
+          "summary": "针对轨道数据中心的太空环境，Nvidia 与 SpaceX 联合设计新计算系统，年芯片投入预计 190 亿美元。",
+          "link": "https://www.ithome.com/1/035/387.htm",
+          "comment": "太空计算将推动高可靠性芯片研发。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "AI 数据创业公司 Eon 完成 2.5 亿美元融资，估值 70 亿美元",
+          "summary": "Eon 获得新一轮融资，资金将用于扩充算力平台与招聘研发人才。",
+          "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "comment": "大模型算力需求上升，相关硬件岗位招聘将增多。",
+          "source": "techcrunch",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Meta AI 眼镜与梅赛德斯-奔驰合作",
+      "summary": "Meta 与德国奔驰合作，将 AI 眼镜嵌入汽车，实现导航、通话等音频内容的无缝传输。",
+      "link": "https://www.ithome.com/1/035/348.htm",
+      "comment": "车载 AI 眼镜是智能驾驶交互的下一步，值得关注供应链机会。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Meta Muse Charm AI 硬件发布",
+      "summary": "Meta 推出外形类似拓麻歌子的 AI 硬件 Muse Charm，售价 299 美元，支持 AI 对话与内容生成。",
+      "link": "https://www.ithome.com/1/035/410.htm",
+      "comment": "入门级 AI 佩戴设备，可能打开消费级 AI 硬件市场。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Motorola Razr Flex 折叠手机泄漏",
+      "summary": "Motorola 新款 Razr Flex 折叠手机实机图曝光，采用与 Galaxy Z Fold 8 类似的折叠结构，几乎无折痕。",
+      "link": "https://9to5google.com/2026/11/30/motorolas-razr-flex-foldable-leaks-in-real-life-images-with-fold-8-shape-almost-no-crease/",
+      "comment": "折叠形态继续细分，供应链上可能出现新材料需求。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Nothing Ear (note) 配套 Essential 应用",
+      "summary": "Nothing 推出 Ear (note) 耳机的 Essential 应用，支持 AI 转录与 MCP 连接器，实现实时语音记录。",
+      "link": "https://www.ithome.com/1/035/342.htm",
+      "comment": "AI 录音功能在智能耳机中仍属创新点。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "OPPO 笔记升级计划覆盖 Pad 5 Pro 与一加平板 3 Pro",
+      "summary": "OPPO 在 OPPO Pad Air6 上的笔记功能即将登陆更多平板，提升跨设备笔记体验。",
+      "link": "https://www.ithome.com/1/035/333.htm",
+      "comment": "强化生态闭环，对平板生产力用户是利好。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为 HarmonyOS 7 AI 快捷栏在折叠屏、平板上全量推送",
+      "summary": "华为 AI 快捷栏默认位于桌面底部右侧，支持 8GB 机型的折叠屏与平板。",
+      "link": "https://www.ithome.com/1/035/336.htm",
+      "comment": "AI 场景入口下沉，提升系统黏性。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Google Tap to Share 扩展至部分 Xiaomi、OPPO、Motorola 机型",
+      "summary": "Tap to Share 新增对选定小米、OPPO、Motorola 手机的支持，实现跨平台照片快速分享。",
+      "link": "https://www.androidauthority.com/tap-to-share-expansion-3741891/",
+      "comment": "生态兼容性提升，间接带动 Android 设备互联需求。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "三星 Exynos 2700 AI 算力提升约 35%",
+      "summary": "基于 GeekBench 数据，Exynos 2700 在 AI 计算上比前代 2600 提升最高约 35%。",
+      "link": "https://www.ithome.com/1/035/394.htm",
+      "comment": "AI 加速器提升，为高性能移动 AI 场景提供支撑。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "苹果数字车钥匙服务扩容至本田",
+      "summary": "通过 iPhone 18 Pro 等设备，用户可在 Apple Wallet 中解锁本田汽车。",
+      "link": "https://www.ithome.com/1/035/400.htm",
+      "comment": "车钥匙数字化进一步渗透，车载系统供应链值得关注。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Nvidia 与 SpaceX 合作发布 Kyber Galaxy 太空计算系统",
+      "summary": "针对轨道数据中心的太空环境，Nvidia 与 SpaceX 联合设计新计算系统，年芯片投入预计 190 亿美元。",
+      "link": "https://www.ithome.com/1/035/387.htm",
+      "comment": "太空计算将推动高可靠性芯片研发。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "AI 数据创业公司 Eon 完成 2.5 亿美元融资，估值 70 亿美元",
+      "summary": "Eon 获得新一轮融资，资金将用于扩充算力平台与招聘研发人才。",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "comment": "大模型算力需求上升，相关硬件岗位招聘将增多。",
+      "source": "techcrunch",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 24.8
+}
