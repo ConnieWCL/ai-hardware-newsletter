@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-04",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 华为Mate X8折叠旗舰今日开售，起售价12999元，标志性大屏折叠技术再升级。",
+    "[国内] 华为WATCH Air超薄智能手表首发，6.9mm机身，售价2499元（国补后2124元），定位轻薄健康。",
+    "[国内] 阿里开源Qwen4-35B-A3B大模型，推理仅激活3B参数，性能媲美千亿级模型。",
+    "[国外] Meta考虑推出Muse AI硬件，探索新形态AI设备的可能性。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Plaud One AI耳机",
+          "summary": "AI降噪耳机，具备实时语音翻译与环境感知功能，评测称几乎实现了AI可穿戴的理想。",
+          "link": "https://www.engadget.com/2331559/plaud-one-review/",
+          "comment": "适合作为AI音频交互的入门级产品。",
+          "source": "engadget",
+          "region": "国外"
+        },
+        {
+          "title": "Pico Space Pro MR/VR头显",
+          "summary": "Pico推出高端混合现实头显，定位专业内容创作与高沉浸游戏，售价2000美元以上。",
+          "link": "https://skarredghost.com/2026/12/02/pico-space-pro-launch-price/",
+          "comment": "中国市场首发，显示国产VR厂商的全球布局。",
+          "source": "skarredghost",
+          "region": "国外"
+        },
+        {
+          "title": "Snap Specs AR眼镜",
+          "summary": "Snap发布首款消费级AR眼镜，已在美国发货，预计2027年初进入欧洲，售价约2000美元。",
+          "link": "https://www.engadget.com/2334218/snap-specs-review/",
+          "comment": "AR眼镜生态仍在探索，硬件成本仍是瓶颈。",
+          "source": "engadget",
+          "region": "国外"
+        },
+        {
+          "title": "KiWear Ring 智能指环",
+          "summary": "轻量化智能指环提供空中鼠标与手势控制，兼容多款XR显示设备，提升便携交互体验。",
+          "link": "https://www.uploadvr.com/kiwear-ring-is-an-intriguing-answer-to-xrs-portable-input-problem/",
+          "comment": "指环类交互仍属小众，但具备潜在增长空间。",
+          "source": "uploadvr",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为Mate X8折叠旗舰",
+          "summary": "华为发布史上最强大折叠手机，12GB+256GB起售价12999元，采用新一代柔性屏与更强NPU。",
+          "link": "https://www.ithome.com/1/036/724.htm",
+          "comment": "继续巩固华为在高端折叠市场的领先地位。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为WATCH Air超薄智能手表",
+          "summary": "6.9mm超薄机身，钛合金一体化设计，售价2499元（国补后2124元），定位轻薄健康。",
+          "link": "https://www.ithome.com/1/036/745.htm",
+          "comment": "在超薄赛道形成差异化竞争。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Meta Muse AI硬件概念",
+          "summary": "Meta CTO透露公司正在考虑开发带屏幕的大尺寸AI硬件，探索新形态设备的可能性。",
+          "link": "https://www.ithome.com/1/036/721.htm",
+          "comment": "Meta或将重新进入硬件生态，关注AI交互。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy S27系列人像视频升级",
+          "summary": "三星准备在新一代Galaxy S27系列中加入电影风格人像视频功能，提升拍摄表现。",
+          "link": "https://www.ithome.com/1/036/720.htm",
+          "comment": "继续强化旗舰摄像竞争力。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "阿里开源Qwen4-35B-A3B大模型",
+          "summary": "新一代多模态模型，推理仅激活3B参数，部分能力媲美千亿参数模型，支持百万上下文。",
+          "link": "https://www.ithome.com/1/036/777.htm",
+          "comment": "降低AI推理成本，对AI硬件算力需求提出新要求。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "DeepSeek开源昇腾生产级推理代码",
+          "summary": "DeepSeek发布在华为昇腾平台上的生产级推理代码，涵盖算子优化、通信与内存管理。",
+          "link": "http://www.geekpark.net/news/374816",
+          "comment": "提升国产AI芯片生态的可用性。",
+          "source": "geekpark",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "Baseten完成30亿美元估值融资",
+          "summary": "Inference平台Baseten获3亿美元融资，估值30亿美元，暗示将大规模扩招AI推理研发团队。",
+          "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "comment": "AI推理服务需求增长，招聘机会增多。",
+          "source": "techcrunch",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Plaud One AI耳机",
+      "summary": "AI降噪耳机，具备实时语音翻译与环境感知功能，评测称几乎实现了AI可穿戴的理想。",
+      "link": "https://www.engadget.com/2331559/plaud-one-review/",
+      "comment": "适合作为AI音频交互的入门级产品。",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "Pico Space Pro MR/VR头显",
+      "summary": "Pico推出高端混合现实头显，定位专业内容创作与高沉浸游戏，售价2000美元以上。",
+      "link": "https://skarredghost.com/2026/12/02/pico-space-pro-launch-price/",
+      "comment": "中国市场首发，显示国产VR厂商的全球布局。",
+      "source": "skarredghost",
+      "region": "国外"
+    },
+    {
+      "title": "Snap Specs AR眼镜",
+      "summary": "Snap发布首款消费级AR眼镜，已在美国发货，预计2027年初进入欧洲，售价约2000美元。",
+      "link": "https://www.engadget.com/2334218/snap-specs-review/",
+      "comment": "AR眼镜生态仍在探索，硬件成本仍是瓶颈。",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "KiWear Ring 智能指环",
+      "summary": "轻量化智能指环提供空中鼠标与手势控制，兼容多款XR显示设备，提升便携交互体验。",
+      "link": "https://www.uploadvr.com/kiwear-ring-is-an-intriguing-answer-to-xrs-portable-input-problem/",
+      "comment": "指环类交互仍属小众，但具备潜在增长空间。",
+      "source": "uploadvr",
+      "region": "国外"
+    },
+    {
+      "title": "华为Mate X8折叠旗舰",
+      "summary": "华为发布史上最强大折叠手机，12GB+256GB起售价12999元，采用新一代柔性屏与更强NPU。",
+      "link": "https://www.ithome.com/1/036/724.htm",
+      "comment": "继续巩固华为在高端折叠市场的领先地位。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为WATCH Air超薄智能手表",
+      "summary": "6.9mm超薄机身，钛合金一体化设计，售价2499元（国补后2124元），定位轻薄健康。",
+      "link": "https://www.ithome.com/1/036/745.htm",
+      "comment": "在超薄赛道形成差异化竞争。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Meta Muse AI硬件概念",
+      "summary": "Meta CTO透露公司正在考虑开发带屏幕的大尺寸AI硬件，探索新形态设备的可能性。",
+      "link": "https://www.ithome.com/1/036/721.htm",
+      "comment": "Meta或将重新进入硬件生态，关注AI交互。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy S27系列人像视频升级",
+      "summary": "三星准备在新一代Galaxy S27系列中加入电影风格人像视频功能，提升拍摄表现。",
+      "link": "https://www.ithome.com/1/036/720.htm",
+      "comment": "继续强化旗舰摄像竞争力。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "阿里开源Qwen4-35B-A3B大模型",
+      "summary": "新一代多模态模型，推理仅激活3B参数，部分能力媲美千亿参数模型，支持百万上下文。",
+      "link": "https://www.ithome.com/1/036/777.htm",
+      "comment": "降低AI推理成本，对AI硬件算力需求提出新要求。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "DeepSeek开源昇腾生产级推理代码",
+      "summary": "DeepSeek发布在华为昇腾平台上的生产级推理代码，涵盖算子优化、通信与内存管理。",
+      "link": "http://www.geekpark.net/news/374816",
+      "comment": "提升国产AI芯片生态的可用性。",
+      "source": "geekpark",
+      "region": "国内"
+    },
+    {
+      "title": "Baseten完成30亿美元估值融资",
+      "summary": "Inference平台Baseten获3亿美元融资，估值30亿美元，暗示将大规模扩招AI推理研发团队。",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "comment": "AI推理服务需求增长，招聘机会增多。",
+      "source": "techcrunch",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 21.0
+}
