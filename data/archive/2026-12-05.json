@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-05",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 华为Mate X8首销即告罄，彰显折叠旗舰热度。",
+    "[国内] 小米手环11携手原神联动，强化生态营销。",
+    "[国内] 小米HAD新版本发布，助力智能驾驶落地。",
+    "[国外] Samsung Galaxy Z Trifold2研发加速，三折叠形态再突破。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Meta Quest 3S 头显对比",
+          "summary": "Meta最新Quest 3S在分辨率、重量和续航上相较Quest 3有显著提升，定位高端VR娱乐与企业培训。",
+          "link": "https://roadtovr.com/quest-3s-quest-3-quest-2-specs-compared/",
+          "comment": "轻量化是提升佩戴舒适度的关键。",
+          "source": "roadtovr",
+          "region": "国外"
+        },
+        {
+          "title": "AI陪伴机器人市场动向",
+          "summary": "中国工厂加速研发具情感交互的AI陪伴机器人，聚焦软硬件一体化与成本压缩。",
+          "link": "https://www.ithome.com/1/037/311.htm",
+          "comment": "情感交互将成为机器人差异化卖点。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为Mate X8大折叠首销",
+          "summary": "全渠道同步开售后即售罄，采用双环形铰链与更轻薄机身，定位高端商务折叠旗舰。",
+          "link": "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html",
+          "comment": "折叠耐用性与成本仍是挑战。",
+          "source": "leiphone",
+          "region": "国内"
+        },
+        {
+          "title": "小米手环 11 × 原神联动",
+          "summary": "小米手环 11 搭配原神主题皮肤发布，强化年轻用户生态，售价约 199 元。",
+          "link": "https://www.ithome.com/1/037/285.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "小米辅助驾驶（HAD）新版本",
+          "summary": "在广州车展发布最新HAD系统，支持更高精度感知与自动泊车，面向中高端SUV。",
+          "link": "https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html",
+          "comment": "",
+          "source": "leiphone",
+          "region": "国内"
+        },
+        {
+          "title": "一加 Turbo 7 Pro 规格曝光",
+          "summary": "搭载 Snapdragon 8 Gen5，预计本月发布，主打极致性能与120W快充。",
+          "link": "https://www.ithome.com/1/037/292.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Z Trifold2 研发进展",
+          "summary": "三星加速三折叠手机研发，预计2027年发布，采用全新柔性屏技术。",
+          "link": "https://www.ithome.com/1/037/325.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Apple Home Collection 智能家居配件",
+          "summary": "苹果联手LG推出智能温控器、泛光灯摄像头等三款新品，定位高端生态系统。",
+          "link": "https://www.ithome.com/1/037/329.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Google Pixel 轻触分享功能开放",
+          "summary": "谷歌将Tap to Share功能向小米、OPPO等品牌开放，提升跨平台内容共享体验。",
+          "link": "https://www.ithome.com/1/037/337.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "高通 AI 协处理器研发计划",
+          "summary": "高通计划在2027年MWC上发布针对手机和平板的专用AI协处理器，聚焦低功耗大模型推理。",
+          "link": "https://www.ithome.com/1/037/356.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "MiniMax M4 大模型发布",
+          "summary": "MiniMax推出M4多模态模型，已适配华为950DT与平头哥真武M890等国产芯片。",
+          "link": "http://www.geekpark.net/news/374873",
+          "comment": "",
+          "source": "geekpark",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "Baseten 融资 30亿美元估值",
+          "summary": "AI 推理平台 Baseten 完成 30亿美元融资，估值达300亿美元，预计大幅扩招研发与销售团队。",
+          "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "comment": "",
+          "source": "techcrunch",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Meta Quest 3S 头显对比",
+      "summary": "Meta最新Quest 3S在分辨率、重量和续航上相较Quest 3有显著提升，定位高端VR娱乐与企业培训。",
+      "link": "https://roadtovr.com/quest-3s-quest-3-quest-2-specs-compared/",
+      "comment": "轻量化是提升佩戴舒适度的关键。",
+      "source": "roadtovr",
+      "region": "国外"
+    },
+    {
+      "title": "AI陪伴机器人市场动向",
+      "summary": "中国工厂加速研发具情感交互的AI陪伴机器人，聚焦软硬件一体化与成本压缩。",
+      "link": "https://www.ithome.com/1/037/311.htm",
+      "comment": "情感交互将成为机器人差异化卖点。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为Mate X8大折叠首销",
+      "summary": "全渠道同步开售后即售罄，采用双环形铰链与更轻薄机身，定位高端商务折叠旗舰。",
+      "link": "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html",
+      "comment": "折叠耐用性与成本仍是挑战。",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "小米手环 11 × 原神联动",
+      "summary": "小米手环 11 搭配原神主题皮肤发布，强化年轻用户生态，售价约 199 元。",
+      "link": "https://www.ithome.com/1/037/285.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "小米辅助驾驶（HAD）新版本",
+      "summary": "在广州车展发布最新HAD系统，支持更高精度感知与自动泊车，面向中高端SUV。",
+      "link": "https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html",
+      "comment": "",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "一加 Turbo 7 Pro 规格曝光",
+      "summary": "搭载 Snapdragon 8 Gen5，预计本月发布，主打极致性能与120W快充。",
+      "link": "https://www.ithome.com/1/037/292.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Z Trifold2 研发进展",
+      "summary": "三星加速三折叠手机研发，预计2027年发布，采用全新柔性屏技术。",
+      "link": "https://www.ithome.com/1/037/325.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Apple Home Collection 智能家居配件",
+      "summary": "苹果联手LG推出智能温控器、泛光灯摄像头等三款新品，定位高端生态系统。",
+      "link": "https://www.ithome.com/1/037/329.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Google Pixel 轻触分享功能开放",
+      "summary": "谷歌将Tap to Share功能向小米、OPPO等品牌开放，提升跨平台内容共享体验。",
+      "link": "https://www.ithome.com/1/037/337.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "高通 AI 协处理器研发计划",
+      "summary": "高通计划在2027年MWC上发布针对手机和平板的专用AI协处理器，聚焦低功耗大模型推理。",
+      "link": "https://www.ithome.com/1/037/356.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "MiniMax M4 大模型发布",
+      "summary": "MiniMax推出M4多模态模型，已适配华为950DT与平头哥真武M890等国产芯片。",
+      "link": "http://www.geekpark.net/news/374873",
+      "comment": "",
+      "source": "geekpark",
+      "region": "国外"
+    },
+    {
+      "title": "Baseten 融资 30亿美元估值",
+      "summary": "AI 推理平台 Baseten 完成 30亿美元融资，估值达300亿美元，预计大幅扩招研发与销售团队。",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "comment": "",
+      "source": "techcrunch",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 33.1
+}
