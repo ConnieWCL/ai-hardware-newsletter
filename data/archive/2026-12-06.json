@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-06",
+  "mode": "llm",
+  "candidates": 62,
+  "overview": [
+    "[国内] 荣耀发布人形机器人，进军AI陪伴硬件；国产垃圾清收机器人X2首秀，接入鸿蒙生态。",
+    "[国外] Omdia预测2030年全球AI眼镜出货6000万部；Meta Quest 3系列对比评测；特斯拉AI4芯片性能仍未饱和。",
+    "[国外] Samsung Galaxy S27 Ultra屏幕峰值亮度达3000尼特；Galaxy Z Fold 8仍有大额折扣；Galaxy S27系列价格泄露。",
+    "[国内] 安伯尼克推出搭载Snapdragon G1 Gen 2的竖屏掌机RG 47G1。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Omdia预测AI眼镜将成为智能头显增长主力",
+          "summary": "预计2030年全球智能头显出货量将从2025年的1540万部增至6000万部，其中AI眼镜出货将从830万部提升至4500万部。",
+          "link": "https://www.ithome.com/1/037/559.htm",
+          "comment": "对AR眼镜厂商是长期增长信号。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Meta Quest 3、Quest 3S 与 Quest 2 规格对比",
+          "summary": "对比三代Meta VR头显的分辨率、刷新率、功耗及价格，帮助用户在升级时做出选择。",
+          "link": "https://roadtovr.com/quest-3s-quest-3-quest-2-specs-compared/",
+          "comment": "Quest 3S定位高端玩家，功耗略升。",
+          "source": "roadtovr",
+          "region": "国外"
+        },
+        {
+          "title": "荣耀人形机器人亮相清迈UTMB",
+          "summary": "荣耀将人形机器人用于国际越野跑赛事，展示从旗舰终端到机器人平台的技术延伸。",
+          "link": "http://www.leikeji.com/article/80974",
+          "comment": "标志着中国厂商向AI陪伴机器人布局。",
+          "source": "leikeji",
+          "region": "国内"
+        },
+        {
+          "title": "国产上门垃圾清收机器人X2接入鸿蒙生态",
+          "summary": "野鸟科技研发的全自动垃圾收集机器人X2成为全球首款上门清收机器人，已加入华为鸿蒙生态。",
+          "link": "https://www.ithome.com/1/037/591.htm",
+          "comment": "智能城市与AI硬件结合的典型案例。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy S27 Ultra 屏幕峰值亮度将达 3000 尼特",
+          "summary": "新一代旗舰屏幕亮度提升400尼特，提升户外可视性，预计将于2027年上半年发布。",
+          "link": "https://www.ithome.com/1/037/561.htm",
+          "comment": "高亮度是三星在高端手机竞争中的差异化点。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy Z Fold 8 仍可享最高750美元折扣",
+          "summary": "Black Friday后仍提供大额优惠，折后价约在1300美元左右，吸引对折叠屏有需求的用户。",
+          "link": "https://9to5google.com/2026/12/04/samsung-galaxy-z-fold-8-sale-post-black-friday/",
+          "comment": "折叠屏价格继续走低，市场渗透有望提升。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy S27 系列价格泄露：Ultra 最高价上调",
+          "summary": "泄露显示S27 Ultra将比前代贵约200美元，Pro版亦有小幅涨价，暗示成本上升。",
+          "link": "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/",
+          "comment": "高端市场利润空间仍在。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy A18 5G 预计下月发布，提供三种配色",
+          "summary": "作为预算机型，A18 5G将保持低价位并提供常规配置，目标年轻用户。",
+          "link": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/",
+          "comment": "填补中低端5G市场空白。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "iPhone Duo 折叠屏应用生态继续扩展",
+          "summary": "已有40万款应用针对iPhone Duo折叠屏进行优化，独立开发者推出创意交互体验。",
+          "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+          "comment": "折叠屏生态成熟度提升，对硬件销量有正向拉动。",
+          "source": "techcrunch",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "特斯拉 AI4 芯片性能仍未达上限，AI5 将用于 Optimus 人形机器人",
+          "summary": "马斯克称AI4运行的FSD软件效率提升约十倍，AI5将首配Optimus机器人，显示芯片潜力仍大。",
+          "link": "https://www.ithome.com/1/037/567.htm",
+          "comment": "机器人芯片布局值得关注。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "安伯尼克 RG 47G1 竖屏掌机搭载 Snapdragon G1 Gen 2",
+          "summary": "新款竖屏Android掌机采用高通骁龙G1 Gen 2处理器，支持多平台模拟，定位复古游戏爱好者。",
+          "link": "https://www.ithome.com/1/037/565.htm",
+          "comment": "国产掌机在芯片选型上已能使用最新Snapdragon。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Omdia预测AI眼镜将成为智能头显增长主力",
+      "summary": "预计2030年全球智能头显出货量将从2025年的1540万部增至6000万部，其中AI眼镜出货将从830万部提升至4500万部。",
+      "link": "https://www.ithome.com/1/037/559.htm",
+      "comment": "对AR眼镜厂商是长期增长信号。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Meta Quest 3、Quest 3S 与 Quest 2 规格对比",
+      "summary": "对比三代Meta VR头显的分辨率、刷新率、功耗及价格，帮助用户在升级时做出选择。",
+      "link": "https://roadtovr.com/quest-3s-quest-3-quest-2-specs-compared/",
+      "comment": "Quest 3S定位高端玩家，功耗略升。",
+      "source": "roadtovr",
+      "region": "国外"
+    },
+    {
+      "title": "荣耀人形机器人亮相清迈UTMB",
+      "summary": "荣耀将人形机器人用于国际越野跑赛事，展示从旗舰终端到机器人平台的技术延伸。",
+      "link": "http://www.leikeji.com/article/80974",
+      "comment": "标志着中国厂商向AI陪伴机器人布局。",
+      "source": "leikeji",
+      "region": "国内"
+    },
+    {
+      "title": "国产上门垃圾清收机器人X2接入鸿蒙生态",
+      "summary": "野鸟科技研发的全自动垃圾收集机器人X2成为全球首款上门清收机器人，已加入华为鸿蒙生态。",
+      "link": "https://www.ithome.com/1/037/591.htm",
+      "comment": "智能城市与AI硬件结合的典型案例。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy S27 Ultra 屏幕峰值亮度将达 3000 尼特",
+      "summary": "新一代旗舰屏幕亮度提升400尼特，提升户外可视性，预计将于2027年上半年发布。",
+      "link": "https://www.ithome.com/1/037/561.htm",
+      "comment": "高亮度是三星在高端手机竞争中的差异化点。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy Z Fold 8 仍可享最高750美元折扣",
+      "summary": "Black Friday后仍提供大额优惠，折后价约在1300美元左右，吸引对折叠屏有需求的用户。",
+      "link": "https://9to5google.com/2026/12/04/samsung-galaxy-z-fold-8-sale-post-black-friday/",
+      "comment": "折叠屏价格继续走低，市场渗透有望提升。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy S27 系列价格泄露：Ultra 最高价上调",
+      "summary": "泄露显示S27 Ultra将比前代贵约200美元，Pro版亦有小幅涨价，暗示成本上升。",
+      "link": "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/",
+      "comment": "高端市场利润空间仍在。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy A18 5G 预计下月发布，提供三种配色",
+      "summary": "作为预算机型，A18 5G将保持低价位并提供常规配置，目标年轻用户。",
+      "link": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/",
+      "comment": "填补中低端5G市场空白。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "iPhone Duo 折叠屏应用生态继续扩展",
+      "summary": "已有40万款应用针对iPhone Duo折叠屏进行优化，独立开发者推出创意交互体验。",
+      "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "comment": "折叠屏生态成熟度提升，对硬件销量有正向拉动。",
+      "source": "techcrunch",
+      "region": "国外"
+    },
+    {
+      "title": "特斯拉 AI4 芯片性能仍未达上限，AI5 将用于 Optimus 人形机器人",
+      "summary": "马斯克称AI4运行的FSD软件效率提升约十倍，AI5将首配Optimus机器人，显示芯片潜力仍大。",
+      "link": "https://www.ithome.com/1/037/567.htm",
+      "comment": "机器人芯片布局值得关注。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "安伯尼克 RG 47G1 竖屏掌机搭载 Snapdragon G1 Gen 2",
+      "summary": "新款竖屏Android掌机采用高通骁龙G1 Gen 2处理器，支持多平台模拟，定位复古游戏爱好者。",
+      "link": "https://www.ithome.com/1/037/565.htm",
+      "comment": "国产掌机在芯片选型上已能使用最新Snapdragon。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 40.5
+}
