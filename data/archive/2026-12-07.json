@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-07",
+  "mode": "llm",
+  "candidates": 46,
+  "overview": [
+    "[国内] 荣耀 X10 Note 将以“能当手机用的入门级平板”姿态月底官宣，抢占平价平板市场。",
+    "[国内] 小米 18 将于 12 月 10 日发布，搭载骁龙 8 至尊版和徕卡双 2 亿像素摄像头，定位高端旗舰。",
+    "[国内] 华为计算宣布基于昇腾超节点的千亿参数 MoE 大模型 Xing4.1‑Preview，展示算力突破。",
+    "[国外] Apple 正在内部讨论为 AI 助手打造专属应用商店，预示 AI 生态将进一步开放。"
+  ],
+  "sections": [
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "荣耀 X10 Note 平板官宣",
+          "summary": "荣耀推出 X10 Note，定位“能当手机用的入门级平板”，预计月底发布，主打全场景业务。",
+          "link": "https://www.ithome.com/1/037/814.htm",
+          "comment": "填补低价平板空白，抢占教育与入门市场。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "小米 18 手机定档",
+          "summary": "小米 18 将于 12 月 10 日发布，搭载高通第六代骁龙 8 至尊版，配备双 2 亿像素徕卡摄像头。",
+          "link": "https://www.ithome.com/1/037/825.htm",
+          "comment": "高端旗舰，继续强化徕卡影像布局。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "小米手表 6 发布",
+          "summary": "小米手表 6 采用 46mm 钛金属表壳，首发专业网球模式，定位全智能旗舰腕表。",
+          "link": "https://www.ithome.com/1/037/826.htm",
+          "comment": "硬件材质升级，拓展运动细分。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "鸿鹄贰号全尺寸双足机器人",
+          "summary": "全球最高全尺寸双足机器人“鸿鹄贰号”发布，高 2.05 米，面向工业与工程级应用。",
+          "link": "https://www.ithome.com/1/037/853.htm",
+          "comment": "展示国产机器人在尺寸与负载上的突破。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "微信 iOS 版实现液态玻璃效果",
+          "summary": "微信 iOS 版在直板 iPhone 上实现液态玻璃 UI 效果，提升视觉体验。",
+          "link": "https://www.ithome.com/1/037/808.htm",
+          "comment": "软件层面的 UI 创新，提升用户黏性。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Google Pixel Tag 与 Samsung Galaxy SmartTag 3 对比",
+          "summary": "两款智能追踪器在外形、续航和功能上各有优势，Pixel Tag 主打简约，SmartTag 3 支持更丰富的生态。",
+          "link": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+          "comment": "竞争加剧，推动硬件功能多样化。",
+          "source": "engadget",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy Watch 隐藏功能盘点",
+          "summary": "三星 Galaxy Watch 系列新增多项不为人知的功能，如健康监测细化和自定义表盘快捷键。",
+          "link": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+          "comment": "通过软件升级提升硬件价值。",
+          "source": "engadget",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung One UI 9 更新导致性能下降的修复方案",
+          "summary": "One UI 9 更新后部分 Galaxy 机型出现卡顿，官方提供了系统调优方案以恢复流畅度。",
+          "link": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+          "comment": "提醒用户关注系统更新对硬件性能的影响。",
+          "source": "engadget",
+          "region": "国外"
+        },
+        {
+          "title": "Apple AI 助手应用商店内部讨论",
+          "summary": "Apple 正在酝酿为 AI 助手打造专属应用商店，用户下载 App 时可同步安装对应 AI 插件。",
+          "link": "https://www.ithome.com/1/037/793.htm",
+          "comment": "AI 生态将向平台化迈进。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Apple 2027 年平价产品线更新计划",
+          "summary": "Apple 计划在 2027 年第一季度优先更新平价产品线，包括 iPhone 18、MacBook Air 与全新 MacBook Neo。",
+          "link": "https://www.ithome.com/1/037/792.htm",
+          "comment": "高端品牌向大众市场渗透的信号。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "华为计算基于昇腾超节点的千亿参数 MoE 大模型 Xing4.1‑Preview",
+          "summary": "中国电信发布 Xing4.1‑Preview，大模型基于华为昇腾超节点，展示国产算力平台的成熟度。",
+          "link": "https://www.ithome.com/1/037/804.htm",
+          "comment": "为 AI 训练提供国产化算力支撑。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "荣耀 X10 Note 平板官宣",
+      "summary": "荣耀推出 X10 Note，定位“能当手机用的入门级平板”，预计月底发布，主打全场景业务。",
+      "link": "https://www.ithome.com/1/037/814.htm",
+      "comment": "填补低价平板空白，抢占教育与入门市场。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "小米 18 手机定档",
+      "summary": "小米 18 将于 12 月 10 日发布，搭载高通第六代骁龙 8 至尊版，配备双 2 亿像素徕卡摄像头。",
+      "link": "https://www.ithome.com/1/037/825.htm",
+      "comment": "高端旗舰，继续强化徕卡影像布局。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "小米手表 6 发布",
+      "summary": "小米手表 6 采用 46mm 钛金属表壳，首发专业网球模式，定位全智能旗舰腕表。",
+      "link": "https://www.ithome.com/1/037/826.htm",
+      "comment": "硬件材质升级，拓展运动细分。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "鸿鹄贰号全尺寸双足机器人",
+      "summary": "全球最高全尺寸双足机器人“鸿鹄贰号”发布，高 2.05 米，面向工业与工程级应用。",
+      "link": "https://www.ithome.com/1/037/853.htm",
+      "comment": "展示国产机器人在尺寸与负载上的突破。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "微信 iOS 版实现液态玻璃效果",
+      "summary": "微信 iOS 版在直板 iPhone 上实现液态玻璃 UI 效果，提升视觉体验。",
+      "link": "https://www.ithome.com/1/037/808.htm",
+      "comment": "软件层面的 UI 创新，提升用户黏性。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Google Pixel Tag 与 Samsung Galaxy SmartTag 3 对比",
+      "summary": "两款智能追踪器在外形、续航和功能上各有优势，Pixel Tag 主打简约，SmartTag 3 支持更丰富的生态。",
+      "link": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+      "comment": "竞争加剧，推动硬件功能多样化。",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy Watch 隐藏功能盘点",
+      "summary": "三星 Galaxy Watch 系列新增多项不为人知的功能，如健康监测细化和自定义表盘快捷键。",
+      "link": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+      "comment": "通过软件升级提升硬件价值。",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung One UI 9 更新导致性能下降的修复方案",
+      "summary": "One UI 9 更新后部分 Galaxy 机型出现卡顿，官方提供了系统调优方案以恢复流畅度。",
+      "link": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+      "comment": "提醒用户关注系统更新对硬件性能的影响。",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "Apple AI 助手应用商店内部讨论",
+      "summary": "Apple 正在酝酿为 AI 助手打造专属应用商店，用户下载 App 时可同步安装对应 AI 插件。",
+      "link": "https://www.ithome.com/1/037/793.htm",
+      "comment": "AI 生态将向平台化迈进。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Apple 2027 年平价产品线更新计划",
+      "summary": "Apple 计划在 2027 年第一季度优先更新平价产品线，包括 iPhone 18、MacBook Air 与全新 MacBook Neo。",
+      "link": "https://www.ithome.com/1/037/792.htm",
+      "comment": "高端品牌向大众市场渗透的信号。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "华为计算基于昇腾超节点的千亿参数 MoE 大模型 Xing4.1‑Preview",
+      "summary": "中国电信发布 Xing4.1‑Preview，大模型基于华为昇腾超节点，展示国产算力平台的成熟度。",
+      "link": "https://www.ithome.com/1/037/804.htm",
+      "comment": "为 AI 训练提供国产化算力支撑。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 42.4
+}
