@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-08",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 雷鸟创新完成数亿元C轮融资，显示AR硬件赛道资本热度上升。",
+    "[国内] 小米发布新一代AI眼镜，定位AI“眼睛”，强化拍照与AI交互。",
+    "[国内] 小米REDMI智能电视2027系列上市，55寸2499元，抢占性价比市场。",
+    "[国内] 华为鸿蒙终端突破一亿台，生态规模扩大，为硬件创新提供系统支撑。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "雷鸟创新完成数亿元C轮融资，全球出货破100万台",
+          "summary": "消费级AR品牌RayNeo完成由多家机构投资的C轮融资，出货量突破100万台，显示AR硬件市场快速增长。",
+          "link": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+          "comment": "融资带来扩产与招聘机会，AI硬件人才需求上升。",
+          "source": "leiphone",
+          "region": "国内"
+        },
+        {
+          "title": "小米新一代AI眼镜官宣",
+          "summary": "小米发布AI眼镜，主打AI视觉与拍照功能，定位为AI的“眼睛”，虽未完整展示显示，但强调智能交互。",
+          "link": "https://www.leikeji.com/article/81006",
+          "comment": "",
+          "source": "leikeji",
+          "region": "国内"
+        },
+        {
+          "title": "Nothing Ear Note AI录音耳机",
+          "summary": "Nothing推出首款AI笔记耳机，售价199美元，内置AI转写功能，提供每月300分钟免费转写。",
+          "link": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+          "comment": "以耳机形态切入AI生产力市场，适合移动办公用户。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Xreal Aura Android XR眼镜附旅行盒",
+          "summary": "Xreal Aura配备便携旅行盒，提升XR眼镜的移动使用便利性，定位高端Android XR设备。",
+          "link": "https://9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Pico Space Pro在中国发布",
+          "summary": "Pico推出Space Pro XR头显，针对中国市场进行本地化，主打高分辨率与低延迟体验。",
+          "link": "https://skarredghost.com/2026/12/07/pico-space-pro-snap-specs/",
+          "comment": "",
+          "source": "skarredghost",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "小米REDMI智能电视2027系列上市",
+          "summary": "小米推出55英寸A Pro 55售价2499元，75英寸A Pro 75售价4999元，定位高性价比大屏电视。",
+          "link": "https://www.ithome.com/1/038/904.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "天翼电信联手优必选发布人形机器人“小优”",
+          "summary": "人形机器人“小优”将在全国数万家电信营业厅部署，提供智能客服与导览功能。",
+          "link": "https://www.ithome.com/1/038/935.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung预计Galaxy Z Fold 9将成为2027年最畅销折叠机",
+          "summary": "三星计划将Galaxy Z Fold 9定位为2027年最受欢迎的折叠手机，继续巩固其在高端折叠市场的领先地位。",
+          "link": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
+          "comment": "",
+          "source": "androidauthority",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "AMD高管：本地AI算力可分担40% Token",
+          "summary": "AMD客户端业务副总裁Rahul Tikoo表示，边缘AI算力可承担约40%推理任务，强调本地大模型运行的带宽与功耗优势。",
+          "link": "https://www.ithome.com/1/038/899.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "华为鸿蒙终端突破一亿台",
+          "summary": "华为宣布鸿蒙系统终端数量突破一亿，标志国产操作系统生态规模化，为硬件创新提供系统支撑。",
+          "link": "https://www.ithome.com/1/038/892.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "雷鸟创新完成数亿元C轮融资，全球出货破100万台",
+      "summary": "消费级AR品牌RayNeo完成由多家机构投资的C轮融资，出货量突破100万台，显示AR硬件市场快速增长。",
+      "link": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+      "comment": "融资带来扩产与招聘机会，AI硬件人才需求上升。",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "小米新一代AI眼镜官宣",
+      "summary": "小米发布AI眼镜，主打AI视觉与拍照功能，定位为AI的“眼睛”，虽未完整展示显示，但强调智能交互。",
+      "link": "https://www.leikeji.com/article/81006",
+      "comment": "",
+      "source": "leikeji",
+      "region": "国内"
+    },
+    {
+      "title": "Nothing Ear Note AI录音耳机",
+      "summary": "Nothing推出首款AI笔记耳机，售价199美元，内置AI转写功能，提供每月300分钟免费转写。",
+      "link": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+      "comment": "以耳机形态切入AI生产力市场，适合移动办公用户。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Xreal Aura Android XR眼镜附旅行盒",
+      "summary": "Xreal Aura配备便携旅行盒，提升XR眼镜的移动使用便利性，定位高端Android XR设备。",
+      "link": "https://9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Pico Space Pro在中国发布",
+      "summary": "Pico推出Space Pro XR头显，针对中国市场进行本地化，主打高分辨率与低延迟体验。",
+      "link": "https://skarredghost.com/2026/12/07/pico-space-pro-snap-specs/",
+      "comment": "",
+      "source": "skarredghost",
+      "region": "国外"
+    },
+    {
+      "title": "小米REDMI智能电视2027系列上市",
+      "summary": "小米推出55英寸A Pro 55售价2499元，75英寸A Pro 75售价4999元，定位高性价比大屏电视。",
+      "link": "https://www.ithome.com/1/038/904.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "天翼电信联手优必选发布人形机器人“小优”",
+      "summary": "人形机器人“小优”将在全国数万家电信营业厅部署，提供智能客服与导览功能。",
+      "link": "https://www.ithome.com/1/038/935.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung预计Galaxy Z Fold 9将成为2027年最畅销折叠机",
+      "summary": "三星计划将Galaxy Z Fold 9定位为2027年最受欢迎的折叠手机，继续巩固其在高端折叠市场的领先地位。",
+      "link": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
+      "comment": "",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "AMD高管：本地AI算力可分担40% Token",
+      "summary": "AMD客户端业务副总裁Rahul Tikoo表示，边缘AI算力可承担约40%推理任务，强调本地大模型运行的带宽与功耗优势。",
+      "link": "https://www.ithome.com/1/038/899.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "华为鸿蒙终端突破一亿台",
+      "summary": "华为宣布鸿蒙系统终端数量突破一亿，标志国产操作系统生态规模化，为硬件创新提供系统支撑。",
+      "link": "https://www.ithome.com/1/038/892.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 17.9
+}
