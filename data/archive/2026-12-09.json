@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-09",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 小米 18 将搭载徕卡双 2 亿像素主摄与潜望长焦，预示高端影像竞争升级。",
+    "[国内] 雷鸟创新完成数亿元 C 轮融资，后续产品研发与团队扩张可期。",
+    "[国内] 小米 AI 眼镜 Pro 将于 12 月 10 日发布，具备持续环境感知与低功耗感知芯片。",
+    "[国外] Nothing 推出首款 AI 记笔记耳机 Ear note，定位生产力硬件，售价 199 美元。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "小米 AI 眼镜 Pro",
+          "summary": "12 月 10 日发布，搭载超低功耗环境感知芯片，支持持续环境感知，定位 AI 眼镜市场。",
+          "link": "https://www.ithome.com/1/038/995.htm",
+          "comment": "可为 AI 生态提供前端感知入口。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Xreal Aura AR 眼镜",
+          "summary": "配备旅行收纳盒的 Android XR 眼镜，提升便携性与使用场景。",
+          "link": "https://9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses/",
+          "comment": "强化 AR 硬件生态，适配 Android 生态。",
+          "source": "9to5google",
+          "region": "国内"
+        },
+        {
+          "title": "Nothing Ear note AI 记笔记耳机",
+          "summary": "首款面向生产力的 AI 耳机，支持实时转写与笔记功能，售价 199 美元。",
+          "link": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+          "comment": "以耳机形态切入 AI 办公市场。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "小米 18 标准版",
+          "summary": "搭载徕卡双 2 亿像素大底主摄与潜望长焦，配合传奇一瞬大模型影像软件。",
+          "link": "https://www.ithome.com/1/038/989.htm",
+          "comment": "高像素与 AI 影像结合，冲击高端市场。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "一加 Turbo 7 Pro",
+          "summary": "配备“终极大招”性能提升，屏幕与影像全面升级，目标超越同档 Turbo 机型。",
+          "link": "https://www.ithome.com/1/039/072.htm",
+          "comment": "强化一加在高性能手机细分的竞争力。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Z Fold 9 预测",
+          "summary": "预计 2027 年成为最畅销折叠机，采用 passport 式折叠设计。",
+          "link": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
+          "comment": "继续巩固 Samsung 在折叠屏市场的领头羊地位。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Apple HomeView 机器人",
+          "summary": "智能显示屏的机器人版本计划 2027 年发布，融合家庭交互与 AI 助手。",
+          "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+          "comment": "拓展 Apple 在智能家居硬件的布局。",
+          "source": "the-verge",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung 动态岛克隆泄露",
+          "summary": "One UI 9.5 将推出自研动态岛功能，提升交互体验。",
+          "link": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
+          "comment": "向 iOS 交互致敬，增强 UI 差异化。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy S28 系列大容量电池测试",
+          "summary": "三星测试 6000mAh 级别电池，计划用于即将发布的 S28 系列。",
+          "link": "https://www.ithome.com/1/038/993.htm",
+          "comment": "提升旗舰续航，满足高功耗需求。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Mecka 机器人数据平台融资",
+          "summary": "融资 1.26亿美元，估值 14亿美元，专注为 AI 实验室提供机器人数据。",
+          "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "comment": "为机器人 AI 研发提供关键数据支撑。",
+          "source": "techcrunch",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "华为盘古大模型回归 2012 实验室",
+          "summary": "余承东不再直接负责 AI 大模型，盘古大模型重新归属研发实验室。",
+          "link": "https://www.ithome.com/1/039/076.htm",
+          "comment": "聚焦基础研发，提升模型创新能力。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "雷鸟创新完成数亿元 C 轮融资",
+          "summary": "获得德礼高、广发信德等机构投资，后续将扩充研发与市场团队。",
+          "link": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+          "comment": "AR 领域加速布局，招聘需求上升。",
+          "source": "leiphone",
+          "region": "国内"
+        },
+        {
+          "title": "理想 AI 眼镜业务拆分独立融资",
+          "summary": "计划 2027 年初启动独立融资，负责人范皓宇，将加大研发与市场投入。",
+          "link": "https://www.ithome.com/1/039/077.htm",
+          "comment": "AI 眼镜细分赛道进入快速扩张期。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "小米 AI 眼镜 Pro",
+      "summary": "12 月 10 日发布，搭载超低功耗环境感知芯片，支持持续环境感知，定位 AI 眼镜市场。",
+      "link": "https://www.ithome.com/1/038/995.htm",
+      "comment": "可为 AI 生态提供前端感知入口。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Xreal Aura AR 眼镜",
+      "summary": "配备旅行收纳盒的 Android XR 眼镜，提升便携性与使用场景。",
+      "link": "https://9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses/",
+      "comment": "强化 AR 硬件生态，适配 Android 生态。",
+      "source": "9to5google",
+      "region": "国内"
+    },
+    {
+      "title": "Nothing Ear note AI 记笔记耳机",
+      "summary": "首款面向生产力的 AI 耳机，支持实时转写与笔记功能，售价 199 美元。",
+      "link": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+      "comment": "以耳机形态切入 AI 办公市场。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "小米 18 标准版",
+      "summary": "搭载徕卡双 2 亿像素大底主摄与潜望长焦，配合传奇一瞬大模型影像软件。",
+      "link": "https://www.ithome.com/1/038/989.htm",
+      "comment": "高像素与 AI 影像结合，冲击高端市场。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "一加 Turbo 7 Pro",
+      "summary": "配备“终极大招”性能提升，屏幕与影像全面升级，目标超越同档 Turbo 机型。",
+      "link": "https://www.ithome.com/1/039/072.htm",
+      "comment": "强化一加在高性能手机细分的竞争力。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Z Fold 9 预测",
+      "summary": "预计 2027 年成为最畅销折叠机，采用 passport 式折叠设计。",
+      "link": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
+      "comment": "继续巩固 Samsung 在折叠屏市场的领头羊地位。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Apple HomeView 机器人",
+      "summary": "智能显示屏的机器人版本计划 2027 年发布，融合家庭交互与 AI 助手。",
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "comment": "拓展 Apple 在智能家居硬件的布局。",
+      "source": "the-verge",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung 动态岛克隆泄露",
+      "summary": "One UI 9.5 将推出自研动态岛功能，提升交互体验。",
+      "link": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
+      "comment": "向 iOS 交互致敬，增强 UI 差异化。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy S28 系列大容量电池测试",
+      "summary": "三星测试 6000mAh 级别电池，计划用于即将发布的 S28 系列。",
+      "link": "https://www.ithome.com/1/038/993.htm",
+      "comment": "提升旗舰续航，满足高功耗需求。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Mecka 机器人数据平台融资",
+      "summary": "融资 1.26亿美元，估值 14亿美元，专注为 AI 实验室提供机器人数据。",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "comment": "为机器人 AI 研发提供关键数据支撑。",
+      "source": "techcrunch",
+      "region": "国外"
+    },
+    {
+      "title": "华为盘古大模型回归 2012 实验室",
+      "summary": "余承东不再直接负责 AI 大模型，盘古大模型重新归属研发实验室。",
+      "link": "https://www.ithome.com/1/039/076.htm",
+      "comment": "聚焦基础研发，提升模型创新能力。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "雷鸟创新完成数亿元 C 轮融资",
+      "summary": "获得德礼高、广发信德等机构投资，后续将扩充研发与市场团队。",
+      "link": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+      "comment": "AR 领域加速布局，招聘需求上升。",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "理想 AI 眼镜业务拆分独立融资",
+      "summary": "计划 2027 年初启动独立融资，负责人范皓宇，将加大研发与市场投入。",
+      "link": "https://www.ithome.com/1/039/077.htm",
+      "comment": "AI 眼镜细分赛道进入快速扩张期。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 40.3
+}
