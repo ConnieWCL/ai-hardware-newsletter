@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-11",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 小米 REDMI K90 Pro Max 成功刷入 iOS 26，开启跨系统玩转 120 fps 体验",
+    "[国内] 雷鸟创新发布第四代彩色光学系统，MicroLED 体积仅 0.15 cm³，推动全彩 AR 量产",
+    "[国内] vivo S70 系列发布会采用定向邀约制，防止票务炒作",
+    "[国外] Apple 在上海举办 Apple at Work，展示端侧 AI 方案"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "雷鸟 iO+ AI 智能眼镜亮相",
+          "summary": "搭载第四代彩色光学系统，提供层次丰富的玳瑁效果，重量仅 45 g，春季上市。",
+          "link": "https://www.ithome.com/1/040/750.htm",
+          "comment": "定位高端消费级 AR，差异化在全彩微型光引擎与轻量化机身。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "小米 REDMI K90 Pro Max 刷入 iOS 26 系统",
+          "summary": "通过逆向实现 iOS 26，支持 120 fps《王者荣耀》等高帧率游戏，展示跨系统硬件潜力。",
+          "link": "https://www.ithome.com/1/040/756.htm",
+          "comment": "虽非官方，但显示 AI 逆向与硬件兼容性的创新空间。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "雷鸟发布全新 AR 光学镜片品牌 RayNeo LENS",
+          "summary": "针对近视用户推出可直接配镜的 AR 镜片，解决市场缺乏适配眼镜的痛点。",
+          "link": "https://www.ithome.com/1/040/743.htm",
+          "comment": "打开 AR 眼镜的普适化入口，提升用户接受度。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Rokid Color glasses 进军欧洲市场",
+          "summary": "配备双彩色显示与智能环形手势输入，融合 Meta Ray‑Ban 与 Realities G2 设计理念。",
+          "link": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+          "comment": "Rokid 为中国企业出海提供案例，展示高端 AR 眼镜的国际竞争力。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "vivo S70 系列发布会采用定向邀约制",
+          "summary": "官方声明未开放售票渠道，防止黄牛倒卖，确保发布会质量。",
+          "link": "https://www.ithome.com/1/040/759.htm",
+          "comment": "体现品牌对渠道管理的严格控制。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Snap Specs AR 眼镜拆解报告",
+          "summary": "iFixit 发现该机采用高强度胶水封装，维修难度大，成本高。",
+          "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+          "comment": "提醒消费者在选购高价 AR 设备时关注后期维护。",
+          "source": "the-verge",
+          "region": "国外"
+        },
+        {
+          "title": "TechCrunch：AI 金融公司 Rogo 融资 37.5 亿美元",
+          "summary": "Rogo 为投行提供 AI 驱动的金融分析工具，最新融资后计划大规模招聘研发人才。",
+          "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+          "comment": "AI 在金融行业的落地加速，招聘需求上升。",
+          "source": "techcrunch",
+          "region": "国外"
+        },
+        {
+          "title": "9to5Google：Galaxy Z Fold 9 将采用更大电池、更薄机身",
+          "summary": "据报道，新一代折叠手机将在保持薄度的同时提升续航，预计 2027 年上半年发布。",
+          "link": "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/",
+          "comment": "折叠屏技术继续向轻薄高续航方向迭代。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "9to5Google：iPhone Duo 隐藏折叠壳位移设置",
+          "summary": "通过隐藏设置将屏幕右移 1.4 mm，为折叠手机壳提供额外空间，提升兼容性。",
+          "link": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
+          "comment": "苹果在细节上帮助折叠配件生态，间接推动行业标准。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "9to5Google：多款硬件促销活动汇总",
+          "summary": "包括 Google Home Speaker、Galaxy Z Fold 8、ASUS Googlebook 等多款产品大幅降价。",
+          "link": "https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/",
+          "comment": "促销季节加速硬件迭代，消费者可低价入手新技术。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "雷鸟第四代彩色光学系统采用 DUV 光刻制造光波导",
+          "summary": "利用深紫外光刻技术实现微型化全彩光引擎，体积仅 0.15 cm³，为 AR 量产奠定工艺基础。",
+          "link": "https://www.ithome.com/1/040/739.htm",
+          "comment": "显示中国在高端光刻与光波导技术上的突破。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Apple at Work 上海活动展示端侧 AI 方案",
+          "summary": "苹果与三顿半、哈啰、小鹏、汪氏皮影合作，演示 Mac 与 iPad 上的本地 AI 推理能力。",
+          "link": "https://www.ithome.com/1/040/757.htm",
+          "comment": "苹果在中国市场推广企业级 AI，提升本地算力需求。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "AI 服装平台 CREABRA 完成新一轮融资，估值 1 亿美元",
+          "summary": "获得新一轮资本注入，计划扩充研发与市场团队，加速 AI 服装定制业务。",
+          "link": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
+          "comment": "AI 在垂直行业的渗透带来招聘热潮。",
+          "source": "leiphone",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "雷鸟 iO+ AI 智能眼镜亮相",
+      "summary": "搭载第四代彩色光学系统，提供层次丰富的玳瑁效果，重量仅 45 g，春季上市。",
+      "link": "https://www.ithome.com/1/040/750.htm",
+      "comment": "定位高端消费级 AR，差异化在全彩微型光引擎与轻量化机身。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "小米 REDMI K90 Pro Max 刷入 iOS 26 系统",
+      "summary": "通过逆向实现 iOS 26，支持 120 fps《王者荣耀》等高帧率游戏，展示跨系统硬件潜力。",
+      "link": "https://www.ithome.com/1/040/756.htm",
+      "comment": "虽非官方，但显示 AI 逆向与硬件兼容性的创新空间。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "雷鸟发布全新 AR 光学镜片品牌 RayNeo LENS",
+      "summary": "针对近视用户推出可直接配镜的 AR 镜片，解决市场缺乏适配眼镜的痛点。",
+      "link": "https://www.ithome.com/1/040/743.htm",
+      "comment": "打开 AR 眼镜的普适化入口，提升用户接受度。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Rokid Color glasses 进军欧洲市场",
+      "summary": "配备双彩色显示与智能环形手势输入，融合 Meta Ray‑Ban 与 Realities G2 设计理念。",
+      "link": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      "comment": "Rokid 为中国企业出海提供案例，展示高端 AR 眼镜的国际竞争力。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "vivo S70 系列发布会采用定向邀约制",
+      "summary": "官方声明未开放售票渠道，防止黄牛倒卖，确保发布会质量。",
+      "link": "https://www.ithome.com/1/040/759.htm",
+      "comment": "体现品牌对渠道管理的严格控制。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Snap Specs AR 眼镜拆解报告",
+      "summary": "iFixit 发现该机采用高强度胶水封装，维修难度大，成本高。",
+      "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+      "comment": "提醒消费者在选购高价 AR 设备时关注后期维护。",
+      "source": "the-verge",
+      "region": "国外"
+    },
+    {
+      "title": "TechCrunch：AI 金融公司 Rogo 融资 37.5 亿美元",
+      "summary": "Rogo 为投行提供 AI 驱动的金融分析工具，最新融资后计划大规模招聘研发人才。",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "comment": "AI 在金融行业的落地加速，招聘需求上升。",
+      "source": "techcrunch",
+      "region": "国外"
+    },
+    {
+      "title": "9to5Google：Galaxy Z Fold 9 将采用更大电池、更薄机身",
+      "summary": "据报道，新一代折叠手机将在保持薄度的同时提升续航，预计 2027 年上半年发布。",
+      "link": "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/",
+      "comment": "折叠屏技术继续向轻薄高续航方向迭代。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "9to5Google：iPhone Duo 隐藏折叠壳位移设置",
+      "summary": "通过隐藏设置将屏幕右移 1.4 mm，为折叠手机壳提供额外空间，提升兼容性。",
+      "link": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
+      "comment": "苹果在细节上帮助折叠配件生态，间接推动行业标准。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "9to5Google：多款硬件促销活动汇总",
+      "summary": "包括 Google Home Speaker、Galaxy Z Fold 8、ASUS Googlebook 等多款产品大幅降价。",
+      "link": "https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/",
+      "comment": "促销季节加速硬件迭代，消费者可低价入手新技术。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "雷鸟第四代彩色光学系统采用 DUV 光刻制造光波导",
+      "summary": "利用深紫外光刻技术实现微型化全彩光引擎，体积仅 0.15 cm³，为 AR 量产奠定工艺基础。",
+      "link": "https://www.ithome.com/1/040/739.htm",
+      "comment": "显示中国在高端光刻与光波导技术上的突破。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Apple at Work 上海活动展示端侧 AI 方案",
+      "summary": "苹果与三顿半、哈啰、小鹏、汪氏皮影合作，演示 Mac 与 iPad 上的本地 AI 推理能力。",
+      "link": "https://www.ithome.com/1/040/757.htm",
+      "comment": "苹果在中国市场推广企业级 AI，提升本地算力需求。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "AI 服装平台 CREABRA 完成新一轮融资，估值 1 亿美元",
+      "summary": "获得新一轮资本注入，计划扩充研发与市场团队，加速 AI 服装定制业务。",
+      "link": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
+      "comment": "AI 在垂直行业的渗透带来招聘热潮。",
+      "source": "leiphone",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 36.3
+}
