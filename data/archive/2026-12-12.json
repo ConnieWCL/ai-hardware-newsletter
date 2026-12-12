@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-12",
+  "mode": "llm",
+  "candidates": 68,
+  "overview": [
+    "[国内] 小米AI眼镜Pro推出虹膜支付与城市伴游，定位高端AI穿戴。",
+    "[国内] 四曲面阔直板手机概念曝光，兼顾曲面手感与宽屏视野。",
+    "[国内] 荣耀15000mAh电池量产评估启动，布局超大容量手机电池。",
+    "[国内] 华为鸿蒙电脑侧载能力开放，提升跨平台应用生态。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "小米AI眼镜Pro全新发布",
+          "summary": "搭载虹膜支付与城市伴游功能，覆盖全国5A景区，定位高端AI穿戴。",
+          "link": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+          "comment": "",
+          "source": "leiphone",
+          "region": "国内"
+        },
+        {
+          "title": "Rokid Color Glasses",
+          "summary": "双彩显示+智能手环实现手势输入，面向欧洲市场的高端AI眼镜。",
+          "link": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "雷鸟创新第四代彩色光学系统",
+          "summary": "全彩MicroLED光引擎体积压缩至0.15cm³，突破AR微型化与量产瓶颈。",
+          "link": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+          "comment": "",
+          "source": "leiphone",
+          "region": "国内"
+        },
+        {
+          "title": "全彩AI眼镜军备竞赛",
+          "summary": "45克、接近万元的全彩AI眼镜亮相，展示光波导技术的最新进展。",
+          "link": "https://www.leikeji.com/article/81103",
+          "comment": "",
+          "source": "leikeji",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "四曲面阔直板手机概念曝光",
+          "summary": "兼顾曲面手感与阔屏视野的四曲面直板手机，贴膜难度是主要挑战。",
+          "link": "https://www.ithome.com/1/041/029.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "荣耀15000mAh电池量产评估启动",
+          "summary": "荣耀Power3已搭载14000mAh，计划2027年实现15000mAh级别大电池量产。",
+          "link": "https://www.ithome.com/1/041/047.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为鸿蒙电脑侧载能力开放",
+          "summary": "HarmonyOS 7.0.0.130 SP9以上版本支持侧载应用，提升PC生态兼容性。",
+          "link": "https://www.ithome.com/1/041/010.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy S27 Ultra防窥屏亮度提升",
+          "summary": "防窥2.0开启后亮度比前代提升40%，兼顾隐私与可视性。",
+          "link": "https://www.ithome.com/1/041/042.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung准备采用硅碳电池提升Galaxy续航",
+          "summary": "新一代硅碳电池将用于未来Galaxy手机，提升容量与充电速度。",
+          "link": "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "iPhone Duo隐藏侧移设置提升折叠壳兼容性",
+          "summary": "通过隐藏设置将屏幕右移1.4mm，为折叠手机提供更多壳体空间。",
+          "link": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Google Home Speaker历史最低价促销",
+          "summary": "Amazon将2026代Google Home Speaker降至8美元，显示智能音箱价格竞争激烈。",
+          "link": "https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "Qualcomm专用AI芯片将首发于小米全球机型",
+          "summary": "新AI芯片提升手机本地AI算力，预计2027年在小米旗舰机型上实现。",
+          "link": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
+          "comment": "",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "AI的下一次提速可能来自量子计算",
+          "summary": "DeepMind Gemini Robotics 2展示了量子计算在机器人控制中的潜力。",
+          "link": "http://www.geekpark.net/news/375287",
+          "comment": "",
+          "source": "geekpark",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "小米AI眼镜Pro全新发布",
+      "summary": "搭载虹膜支付与城市伴游功能，覆盖全国5A景区，定位高端AI穿戴。",
+      "link": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+      "comment": "",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "Rokid Color Glasses",
+      "summary": "双彩显示+智能手环实现手势输入，面向欧洲市场的高端AI眼镜。",
+      "link": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "雷鸟创新第四代彩色光学系统",
+      "summary": "全彩MicroLED光引擎体积压缩至0.15cm³，突破AR微型化与量产瓶颈。",
+      "link": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+      "comment": "",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "全彩AI眼镜军备竞赛",
+      "summary": "45克、接近万元的全彩AI眼镜亮相，展示光波导技术的最新进展。",
+      "link": "https://www.leikeji.com/article/81103",
+      "comment": "",
+      "source": "leikeji",
+      "region": "国内"
+    },
+    {
+      "title": "四曲面阔直板手机概念曝光",
+      "summary": "兼顾曲面手感与阔屏视野的四曲面直板手机，贴膜难度是主要挑战。",
+      "link": "https://www.ithome.com/1/041/029.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "荣耀15000mAh电池量产评估启动",
+      "summary": "荣耀Power3已搭载14000mAh，计划2027年实现15000mAh级别大电池量产。",
+      "link": "https://www.ithome.com/1/041/047.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为鸿蒙电脑侧载能力开放",
+      "summary": "HarmonyOS 7.0.0.130 SP9以上版本支持侧载应用，提升PC生态兼容性。",
+      "link": "https://www.ithome.com/1/041/010.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy S27 Ultra防窥屏亮度提升",
+      "summary": "防窥2.0开启后亮度比前代提升40%，兼顾隐私与可视性。",
+      "link": "https://www.ithome.com/1/041/042.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung准备采用硅碳电池提升Galaxy续航",
+      "summary": "新一代硅碳电池将用于未来Galaxy手机，提升容量与充电速度。",
+      "link": "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "iPhone Duo隐藏侧移设置提升折叠壳兼容性",
+      "summary": "通过隐藏设置将屏幕右移1.4mm，为折叠手机提供更多壳体空间。",
+      "link": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Google Home Speaker历史最低价促销",
+      "summary": "Amazon将2026代Google Home Speaker降至8美元，显示智能音箱价格竞争激烈。",
+      "link": "https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Qualcomm专用AI芯片将首发于小米全球机型",
+      "summary": "新AI芯片提升手机本地AI算力，预计2027年在小米旗舰机型上实现。",
+      "link": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
+      "comment": "",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "AI的下一次提速可能来自量子计算",
+      "summary": "DeepMind Gemini Robotics 2展示了量子计算在机器人控制中的潜力。",
+      "link": "http://www.geekpark.net/news/375287",
+      "comment": "",
+      "source": "geekpark",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 20.0
+}
