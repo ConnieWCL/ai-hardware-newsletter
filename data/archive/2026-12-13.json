@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-13",
+  "mode": "llm",
+  "candidates": 46,
+  "overview": [
+    "[国内] 华为2026年营收目标超万亿元，昇腾AI芯片出货破百万，暗示大规模招聘。",
+    "[国内] 小米18 Fold折叠手机本周销量约13.05万台，折叠屏需求回暖。",
+    "[国内] 荣耀X10 Note平板全新保护套上市，加入手写笔槽与支架，提升AI办公体验。",
+    "[国外] 苹果计划在iPhone 20周年推出史上最大规模新品阵容，涵盖AI眼镜、HomeView机器人等。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "苹果2027年AI智能眼镜曝光",
+          "summary": "苹果计划在2027年推出首款AI智能眼镜，作为iPhone 20周年产品阵容的一部分，主打AR交互与AI助理功能。",
+          "link": "https://www.ithome.com/1/041/262.htm",
+          "comment": "标志性进入AR硬件市场，竞争对手需关注其生态整合。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "LG Display人形机器人专用Real‑Face显示屏",
+          "summary": "LG将在CES2027展示首款为人形机器人设计的真实面孔显示屏，提供高分辨率、低延迟的人机交互视觉。",
+          "link": "https://www.ithome.com/1/041/194.htm",
+          "comment": "显示技术突破，为机器人情感交互提供硬件支撑。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "荣耀X10 Note平板全新保护套亮相",
+          "summary": "荣耀推出配有手写笔收纳槽和支架的保护套，提升平板在AI绘图与远程办公场景下的使用便利性。",
+          "link": "https://www.ithome.com/1/041/253.htm",
+          "comment": "细分配件市场，抢占AI创作用户。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "小米18 Fold折叠手机销量突破13.05万台",
+          "summary": "截至2026年第48周，小米18 Fold累计销量约13.05万台，显示折叠屏市场需求回暖。",
+          "link": "https://www.ithome.com/1/041/228.htm",
+          "comment": "折叠屏供应链进入规模化阶段。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为Pura X Max阔折叠手机销量突破72.49万台",
+          "summary": "华为Pura X Max截至2026年第48周销量约72.49万台，定价10,999元起，巩固高端折叠市场份额。",
+          "link": "https://www.ithome.com/1/041/229.htm",
+          "comment": "高端定价策略仍具竞争力。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "苹果iPhone 20周年史上最大规模新品阵容",
+          "summary": "苹果计划在2027年3月发布包括新iPhone、AI眼镜、HomeView机器人等在内的多款产品，形成史上最大规模发布会。",
+          "link": "https://www.ithome.com/1/041/260.htm",
+          "comment": "全球市场同步升级，供应链压力将显著上升。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "苹果2027年Apple Watch全线重新设计",
+          "summary": "苹果将在2027年推出全新设计的Apple Watch三大系列，配合watchOS深度升级，强化健康与AI功能。",
+          "link": "https://www.ithome.com/1/041/259.htm",
+          "comment": "可望提升可穿戴设备的AI交互深度。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung准备在Galaxy手机采用硅碳复合电池",
+          "summary": "三星泄露将为未来Galaxy手机使用硅碳复合电池，以提升容量与充电速度，预计2028年量产。",
+          "link": "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+          "comment": "电池技术升级将对竞争格局产生连锁影响。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "华为昇腾AI芯片出货突破百万",
+          "summary": "华为2026年昇腾系列AI芯片累计出货量已超过100万颗，支撑其云端与边缘AI业务。",
+          "link": "http://www.geekpark.net/news/375295",
+          "comment": "芯片自研能力提升，招聘需求随之扩大。",
+          "source": "geekpark",
+          "region": "国内"
+        },
+        {
+          "title": "Android Authority测试iPhone 18 Pro Max 60W快充",
+          "summary": "iPhone 18 Pro Max在60W快充下表现领先，同代Pixel充电速度明显落后。",
+          "link": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+          "comment": "快充技术仍是高端手机竞争焦点。",
+          "source": "androidauthority",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "苹果2027年AI智能眼镜曝光",
+      "summary": "苹果计划在2027年推出首款AI智能眼镜，作为iPhone 20周年产品阵容的一部分，主打AR交互与AI助理功能。",
+      "link": "https://www.ithome.com/1/041/262.htm",
+      "comment": "标志性进入AR硬件市场，竞争对手需关注其生态整合。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "LG Display人形机器人专用Real‑Face显示屏",
+      "summary": "LG将在CES2027展示首款为人形机器人设计的真实面孔显示屏，提供高分辨率、低延迟的人机交互视觉。",
+      "link": "https://www.ithome.com/1/041/194.htm",
+      "comment": "显示技术突破，为机器人情感交互提供硬件支撑。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "荣耀X10 Note平板全新保护套亮相",
+      "summary": "荣耀推出配有手写笔收纳槽和支架的保护套，提升平板在AI绘图与远程办公场景下的使用便利性。",
+      "link": "https://www.ithome.com/1/041/253.htm",
+      "comment": "细分配件市场，抢占AI创作用户。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "小米18 Fold折叠手机销量突破13.05万台",
+      "summary": "截至2026年第48周，小米18 Fold累计销量约13.05万台，显示折叠屏市场需求回暖。",
+      "link": "https://www.ithome.com/1/041/228.htm",
+      "comment": "折叠屏供应链进入规模化阶段。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为Pura X Max阔折叠手机销量突破72.49万台",
+      "summary": "华为Pura X Max截至2026年第48周销量约72.49万台，定价10,999元起，巩固高端折叠市场份额。",
+      "link": "https://www.ithome.com/1/041/229.htm",
+      "comment": "高端定价策略仍具竞争力。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "苹果iPhone 20周年史上最大规模新品阵容",
+      "summary": "苹果计划在2027年3月发布包括新iPhone、AI眼镜、HomeView机器人等在内的多款产品，形成史上最大规模发布会。",
+      "link": "https://www.ithome.com/1/041/260.htm",
+      "comment": "全球市场同步升级，供应链压力将显著上升。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "苹果2027年Apple Watch全线重新设计",
+      "summary": "苹果将在2027年推出全新设计的Apple Watch三大系列，配合watchOS深度升级，强化健康与AI功能。",
+      "link": "https://www.ithome.com/1/041/259.htm",
+      "comment": "可望提升可穿戴设备的AI交互深度。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung准备在Galaxy手机采用硅碳复合电池",
+      "summary": "三星泄露将为未来Galaxy手机使用硅碳复合电池，以提升容量与充电速度，预计2028年量产。",
+      "link": "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+      "comment": "电池技术升级将对竞争格局产生连锁影响。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "华为昇腾AI芯片出货突破百万",
+      "summary": "华为2026年昇腾系列AI芯片累计出货量已超过100万颗，支撑其云端与边缘AI业务。",
+      "link": "http://www.geekpark.net/news/375295",
+      "comment": "芯片自研能力提升，招聘需求随之扩大。",
+      "source": "geekpark",
+      "region": "国内"
+    },
+    {
+      "title": "Android Authority测试iPhone 18 Pro Max 60W快充",
+      "summary": "iPhone 18 Pro Max在60W快充下表现领先，同代Pixel充电速度明显落后。",
+      "link": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+      "comment": "快充技术仍是高端手机竞争焦点。",
+      "source": "androidauthority",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 20.8
+}
