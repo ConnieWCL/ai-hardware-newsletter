@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-16",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] DeepSeek 与华为合作，昇腾算子效率提升 3.57 倍，推动国产 AI 算力升级。",
+    "[国内] 小米 REDMI Note 18 系列定档 12 月 22 日，首发 Pro Max 机型，强化续航与防摔。",
+    "[国内] Apple Home Collection 智能家居配件在国内上线，携手 LG 与施耐德电气。",
+    "[国外] Samsung Galaxy Z Flip 8 降价至 999.99 美元，促销力度加大。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Meta Ray‑Ban Gen 2 Wayfarer 智能眼镜降价",
+          "summary": "Meta 与 Ray‑Ban 合作的 Gen 2 Wayfarer 智能眼镜在美国降价 25%，售价回落至黑五水平，推动消费级 AR 眼镜普及。",
+          "link": "https://www.androidauthority.com/meta-ray-ban-gen-2-wayfarer-deal-3746237/",
+          "comment": "价格回落有望提升销量，吸引更多内容创作者。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Xreal Aura 更新提升手部追踪与散热",
+          "summary": "Xreal 发布 Aura 头显 1.1 版，优化手部追踪算法、降低散热并提升有线镜像画质，提升沉浸感与舒适度。",
+          "link": "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/",
+          "comment": "技术迭代快速，竞争力提升。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "大晓机器人开源 Kairos 3.2 世界模型",
+          "summary": "大晓机器人发布 Kairos 3.2，首个面向具身智能体的双脑协同模型，支持端侧实时闭环与多粒度指令执行。",
+          "link": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+          "comment": "为机器人与 AI 交互提供底层框架，具备商业化潜力。",
+          "source": "leiphone",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "小米 REDMI Note 18 系列定档",
+          "summary": "REDMI Note 18 系列将于 12 月 22 日发布，首发 Pro Max 机型，主打超国标品质，提升防摔、防水、续航与流畅体验。",
+          "link": "https://www.ithome.com/1/042/560.htm",
+          "comment": "定位国民旗舰，抢占中高端市场。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Apple Home Collection 智能家居配件国内开售",
+          "summary": "Apple 与 LG、施耐德电气合作的 Home Collection 包括摄像头、门铃、智能门锁等，正式在国内线上线下渠道发售。",
+          "link": "https://www.ithome.com/1/042/482.htm",
+          "comment": "苹果布局智能家居生态，提升生态黏性。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "DeepSeek 与华为合作提升算子效率",
+          "summary": "DeepSeek 使用华为昇腾加速卡，算子效率提升 3.57 倍，显著提升国产大模型推理性能。",
+          "link": "https://www.ithome.com/1/042/534.htm",
+          "comment": "算力突破为国产 AI 应用提供新动能。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Z Flip 8 降价至 999.99 美元",
+          "summary": "三星最新折叠手机 Z Flip 8 在亚马逊降价至 999.99 美元，接近历史最低价，刺激销量。",
+          "link": "https://www.androidauthority.com/samsung-galaxy-z-flip-8-deal-2-3746775/",
+          "comment": "价格竞争加剧，折叠手机进入大众化阶段。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Motorola 计划在 CES 2027 推出折叠手机",
+          "summary": "Motorola 将于 2027 年 1 月 6 日的 CES 展示全新折叠手机，目标与 iPhone Duo、Galaxy Fold 8 同台竞争。",
+          "link": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+          "comment": "美国品牌再入折叠赛道，市场竞争更激烈。",
+          "source": "engadget",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy S27 系列人像视频升级",
+          "summary": "三星 One UI 9.5 Beta 引入 4 款电影级滤镜和 24fps 人像视频，提升拍摄质感。",
+          "link": "https://www.ithome.com/1/042/551.htm",
+          "comment": "软件层面提升用户拍摄体验。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "Apple iOS / iPadOS 27.4 开发者预览版 Beta 发布",
+          "summary": "iOS/iPadOS 27.4 Beta 修复 TLS 证书问题，提升安全性与兼容性。",
+          "link": "https://www.ithome.com/1/042/519.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "模思智能发布 MOSS‑Live 1.1 全双工交互系统",
+          "summary": "MOSS‑Live 1.1 在原有实时视听理解基础上，新增视觉主动交互、多人对话识别等功能。",
+          "link": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
+          "comment": "",
+          "source": "leiphone",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "Goodfire 完成 2 亿美元融资，估值 21 亿美元",
+          "summary": "AI 安全审计公司 Goodfire 获得 2 亿美元新融资，计划扩充安全审计与研发团队。",
+          "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "comment": "资金注入将带来更多安全岗位机会。",
+          "source": "techcrunch",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Meta Ray‑Ban Gen 2 Wayfarer 智能眼镜降价",
+      "summary": "Meta 与 Ray‑Ban 合作的 Gen 2 Wayfarer 智能眼镜在美国降价 25%，售价回落至黑五水平，推动消费级 AR 眼镜普及。",
+      "link": "https://www.androidauthority.com/meta-ray-ban-gen-2-wayfarer-deal-3746237/",
+      "comment": "价格回落有望提升销量，吸引更多内容创作者。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Xreal Aura 更新提升手部追踪与散热",
+      "summary": "Xreal 发布 Aura 头显 1.1 版，优化手部追踪算法、降低散热并提升有线镜像画质，提升沉浸感与舒适度。",
+      "link": "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/",
+      "comment": "技术迭代快速，竞争力提升。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "大晓机器人开源 Kairos 3.2 世界模型",
+      "summary": "大晓机器人发布 Kairos 3.2，首个面向具身智能体的双脑协同模型，支持端侧实时闭环与多粒度指令执行。",
+      "link": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+      "comment": "为机器人与 AI 交互提供底层框架，具备商业化潜力。",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "小米 REDMI Note 18 系列定档",
+      "summary": "REDMI Note 18 系列将于 12 月 22 日发布，首发 Pro Max 机型，主打超国标品质，提升防摔、防水、续航与流畅体验。",
+      "link": "https://www.ithome.com/1/042/560.htm",
+      "comment": "定位国民旗舰，抢占中高端市场。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Apple Home Collection 智能家居配件国内开售",
+      "summary": "Apple 与 LG、施耐德电气合作的 Home Collection 包括摄像头、门铃、智能门锁等，正式在国内线上线下渠道发售。",
+      "link": "https://www.ithome.com/1/042/482.htm",
+      "comment": "苹果布局智能家居生态，提升生态黏性。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "DeepSeek 与华为合作提升算子效率",
+      "summary": "DeepSeek 使用华为昇腾加速卡，算子效率提升 3.57 倍，显著提升国产大模型推理性能。",
+      "link": "https://www.ithome.com/1/042/534.htm",
+      "comment": "算力突破为国产 AI 应用提供新动能。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Z Flip 8 降价至 999.99 美元",
+      "summary": "三星最新折叠手机 Z Flip 8 在亚马逊降价至 999.99 美元，接近历史最低价，刺激销量。",
+      "link": "https://www.androidauthority.com/samsung-galaxy-z-flip-8-deal-2-3746775/",
+      "comment": "价格竞争加剧，折叠手机进入大众化阶段。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Motorola 计划在 CES 2027 推出折叠手机",
+      "summary": "Motorola 将于 2027 年 1 月 6 日的 CES 展示全新折叠手机，目标与 iPhone Duo、Galaxy Fold 8 同台竞争。",
+      "link": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+      "comment": "美国品牌再入折叠赛道，市场竞争更激烈。",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy S27 系列人像视频升级",
+      "summary": "三星 One UI 9.5 Beta 引入 4 款电影级滤镜和 24fps 人像视频，提升拍摄质感。",
+      "link": "https://www.ithome.com/1/042/551.htm",
+      "comment": "软件层面提升用户拍摄体验。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Apple iOS / iPadOS 27.4 开发者预览版 Beta 发布",
+      "summary": "iOS/iPadOS 27.4 Beta 修复 TLS 证书问题，提升安全性与兼容性。",
+      "link": "https://www.ithome.com/1/042/519.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "模思智能发布 MOSS‑Live 1.1 全双工交互系统",
+      "summary": "MOSS‑Live 1.1 在原有实时视听理解基础上，新增视觉主动交互、多人对话识别等功能。",
+      "link": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
+      "comment": "",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "Goodfire 完成 2 亿美元融资，估值 21 亿美元",
+      "summary": "AI 安全审计公司 Goodfire 获得 2 亿美元新融资，计划扩充安全审计与研发团队。",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "comment": "资金注入将带来更多安全岗位机会。",
+      "source": "techcrunch",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 32.8
+}
