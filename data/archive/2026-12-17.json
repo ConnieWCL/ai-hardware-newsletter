@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-17",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 华为应用市场上线 Android 模拟器 Ohdroid，支持 microG 与 Magisk，展示华为在软硬件融合上的新布局。",
+    "[国外] Apple Vision Pro 供货紧张，多家门店几乎缺货，暗示其商业化挑战。",
+    "[国外] Samsung Galaxy Z Flip 8 价格下调至 999.99 美元，折扣力度显著。",
+    "[国内] 地平线机器人实验室发布 HoloAgent-1 框架，推动具身智能体多机协作。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Apple Vision Pro 供货紧张，门店库存几乎枯竭",
+          "summary": "Apple Vision Pro 在美国门店几乎全部缺货，显示出供应链瓶颈和市场接受度问题。",
+          "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "comment": "供货紧张可能导致用户转向更经济的 AR 方案。",
+          "source": "the-verge",
+          "region": "国外"
+        },
+        {
+          "title": "Meta AI 智能眼镜推出 Muse 语音助手",
+          "summary": "Meta 在美国推出 Muse 语音助手，用户可通过语音唤醒并控制 AI 眼镜，实现更自然的人机交互。",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "comment": "增强 AI 助手功能，为智能眼镜打开消费级市场。",
+          "source": "the-verge",
+          "region": "国外"
+        },
+        {
+          "title": "RayNeo iO AI 眼镜评测：33克轻量化设计，类似智能手表的交互",
+          "summary": "RayNeo iO 采用单色显示和旋转表盘，重量仅 33 克，定位轻便日常使用的 AI 眼镜。",
+          "link": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+          "comment": "轻量化是消费级 AI 眼镜的关键竞争点。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为应用市场上线 Android 模拟器 Ohdroid",
+          "summary": "Ohdroid 支持 microG 与 Magisk，用户可在华为设备上直接运行 Android 应用，提升生态兼容性。",
+          "link": "https://www.ithome.com/1/043/156.htm",
+          "comment": "强化华为生态闭环，吸引 Android 开发者。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "地平线机器人实验室发布 HoloAgent-1 框架",
+          "summary": "HoloAgent-1 将机器人导航、操作、单机执行及多机协作统一到一个框架，支持仿真与真机部署。",
+          "link": "https://www.ithome.com/1/043/158.htm",
+          "comment": "为国产机器人提供统一软件栈，降低研发成本。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "27 岁科幻迷创立数据公司估值 14 亿美元",
+          "summary": "该公司不造机器人，靠 AI 数据服务估值 14 亿美元，展示数据赛道的高成长性。",
+          "link": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
+          "comment": "数据资产成为 AI 硬件公司新的融资亮点。",
+          "source": "leiphone",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Z Flip 8 价格下调至 999.99 美元",
+          "summary": "Amazon 上 Samsung 最新折叠手机 Z Flip 8 降至 999.99 美元，折扣约 200 美元。",
+          "link": "https://www.androidauthority.com/samsung-galaxy-z-flip-8-deal-2-3746775/",
+          "comment": "价格回落有望刺激折叠屏消费升级。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Google Pixel Buds Pro 2 大幅降价促销",
+          "summary": "Pixel Buds Pro 2 在多平台最高降价 134 美元，搭配 Pixel Watch 与手机优惠，形成生态捆绑。",
+          "link": "https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
+          "comment": "降价策略提升音频硬件在 AI 生态中的渗透率。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "Apple Vision Pro 业务收缩，转向智能眼镜",
+          "summary": "苹果削减 Vision Pro 销售规模并裁员，研发重心转向更轻量化的智能眼镜。",
+          "link": "https://www.ithome.com/1/043/201.htm",
+          "comment": "从高端头显转向消费级眼镜，符合成本控制趋势。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Apple Vision Pro 供货紧张，门店库存几乎枯竭",
+      "summary": "Apple Vision Pro 在美国门店几乎全部缺货，显示出供应链瓶颈和市场接受度问题。",
+      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "comment": "供货紧张可能导致用户转向更经济的 AR 方案。",
+      "source": "the-verge",
+      "region": "国外"
+    },
+    {
+      "title": "Meta AI 智能眼镜推出 Muse 语音助手",
+      "summary": "Meta 在美国推出 Muse 语音助手，用户可通过语音唤醒并控制 AI 眼镜，实现更自然的人机交互。",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "comment": "增强 AI 助手功能，为智能眼镜打开消费级市场。",
+      "source": "the-verge",
+      "region": "国外"
+    },
+    {
+      "title": "RayNeo iO AI 眼镜评测：33克轻量化设计，类似智能手表的交互",
+      "summary": "RayNeo iO 采用单色显示和旋转表盘，重量仅 33 克，定位轻便日常使用的 AI 眼镜。",
+      "link": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+      "comment": "轻量化是消费级 AI 眼镜的关键竞争点。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "华为应用市场上线 Android 模拟器 Ohdroid",
+      "summary": "Ohdroid 支持 microG 与 Magisk，用户可在华为设备上直接运行 Android 应用，提升生态兼容性。",
+      "link": "https://www.ithome.com/1/043/156.htm",
+      "comment": "强化华为生态闭环，吸引 Android 开发者。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "地平线机器人实验室发布 HoloAgent-1 框架",
+      "summary": "HoloAgent-1 将机器人导航、操作、单机执行及多机协作统一到一个框架，支持仿真与真机部署。",
+      "link": "https://www.ithome.com/1/043/158.htm",
+      "comment": "为国产机器人提供统一软件栈，降低研发成本。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "27 岁科幻迷创立数据公司估值 14 亿美元",
+      "summary": "该公司不造机器人，靠 AI 数据服务估值 14 亿美元，展示数据赛道的高成长性。",
+      "link": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
+      "comment": "数据资产成为 AI 硬件公司新的融资亮点。",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Z Flip 8 价格下调至 999.99 美元",
+      "summary": "Amazon 上 Samsung 最新折叠手机 Z Flip 8 降至 999.99 美元，折扣约 200 美元。",
+      "link": "https://www.androidauthority.com/samsung-galaxy-z-flip-8-deal-2-3746775/",
+      "comment": "价格回落有望刺激折叠屏消费升级。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Google Pixel Buds Pro 2 大幅降价促销",
+      "summary": "Pixel Buds Pro 2 在多平台最高降价 134 美元，搭配 Pixel Watch 与手机优惠，形成生态捆绑。",
+      "link": "https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
+      "comment": "降价策略提升音频硬件在 AI 生态中的渗透率。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Apple Vision Pro 业务收缩，转向智能眼镜",
+      "summary": "苹果削减 Vision Pro 销售规模并裁员，研发重心转向更轻量化的智能眼镜。",
+      "link": "https://www.ithome.com/1/043/201.htm",
+      "comment": "从高端头显转向消费级眼镜，符合成本控制趋势。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 178.4
+}
