@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-18",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 小米 18 Fold 搭载澎湃 OS 4.0 Beta，新增录屏上岛等功能，抢先体验折叠旗舰。",
+    "[国内] vivo S70 系列发布，首搭天玑 8450 满血版和第四代骁龙 8s，定位高性价比中高端。",
+    "[国内] 智能戒指成为 AI 硬件新风口，众多前高管创业布局，预示可穿戴 AI 生态爆发。",
+    "[国外] Apple iPhone Air 2 机模曝光，双摄+更厚机身，暗示苹果继续细分产品线。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "智能戒指成为 AI 硬件新风口",
+          "summary": "小米、字节、美团前高管聚焦智能戒指创业，凭借 AI 交互与健康监测，开启可穿戴 AI 新赛道。",
+          "link": "https://www.leikeji.com/article/81175",
+          "comment": "硬件创业热度提升，招聘需求或随之增长。",
+          "source": "leikeji",
+          "region": "国内"
+        },
+        {
+          "title": "RayNeo iO AI 眼镜",
+          "summary": "33 克轻量化显示智能眼镜，配备手表式旋钮和手势控制，定位轻便 AR 佩戴设备。",
+          "link": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+          "comment": "符合低功耗、时尚化趋势。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "小米 18 Fold 搭载澎湃 OS 4.0.100.1 Beta",
+          "summary": "新系统加入录屏上岛、信号堆叠等功能，机型包括 18 Fold，提升折叠体验。",
+          "link": "https://www.ithome.com/1/043/782.htm",
+          "comment": "折叠旗舰继续深化软硬件协同。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "vivo S70 系列正式开售",
+          "summary": "标配天玑 8450 满血版或第四代骁龙 8s，国补价 2899 元起，定位中高端性价比。",
+          "link": "https://www.ithome.com/1/043/832.htm",
+          "comment": "芯片阵容多样化，抢占 2027 年中端市场。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Apple iPhone Air 2 机模曝光",
+          "summary": "机身更厚，配备后置双摄，暗示苹果继续细分 iPhone 产品线。",
+          "link": "https://www.ithome.com/1/043/836.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Apple Vision Pro 销售受限",
+          "summary": "受供应紧张影响，Apple 可能缩减 Vision Pro 销售规模。",
+          "link": "https://roadtovr.com/apple-vision-pro-scaled-back-store-availablity-discontinued/",
+          "comment": "",
+          "source": "roadtovr",
+          "region": "国外"
+        },
+        {
+          "title": "Apple 2027 未来产品路线图",
+          "summary": "预计2027年推出折叠 iPhone、Siri AI 与 OLED iPad Mini，展示长线创新布局。",
+          "link": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
+          "comment": "",
+          "source": "engadget",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "Google 联手 Nvidia、Apple、Intel 推出 LiteRT 加速",
+          "summary": "跨平台端侧推理运行时提升 1.6 倍，降低功耗，助力 Gemma 4 本地大模型运行。",
+          "link": "https://www.ithome.com/1/043/801.htm",
+          "comment": "AI 推理性能提升，利好边缘设备生态。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "国家人形机器人产业标准体系指南发布",
+          "summary": "工信部等九部门制定 2028 年前完成 100 项关键标准的目标，推动机器人产业标准化。",
+          "link": "https://www.ithome.com/1/043/827.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "智能戒指成为 AI 硬件新风口",
+      "summary": "小米、字节、美团前高管聚焦智能戒指创业，凭借 AI 交互与健康监测，开启可穿戴 AI 新赛道。",
+      "link": "https://www.leikeji.com/article/81175",
+      "comment": "硬件创业热度提升，招聘需求或随之增长。",
+      "source": "leikeji",
+      "region": "国内"
+    },
+    {
+      "title": "RayNeo iO AI 眼镜",
+      "summary": "33 克轻量化显示智能眼镜，配备手表式旋钮和手势控制，定位轻便 AR 佩戴设备。",
+      "link": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+      "comment": "符合低功耗、时尚化趋势。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "小米 18 Fold 搭载澎湃 OS 4.0.100.1 Beta",
+      "summary": "新系统加入录屏上岛、信号堆叠等功能，机型包括 18 Fold，提升折叠体验。",
+      "link": "https://www.ithome.com/1/043/782.htm",
+      "comment": "折叠旗舰继续深化软硬件协同。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "vivo S70 系列正式开售",
+      "summary": "标配天玑 8450 满血版或第四代骁龙 8s，国补价 2899 元起，定位中高端性价比。",
+      "link": "https://www.ithome.com/1/043/832.htm",
+      "comment": "芯片阵容多样化，抢占 2027 年中端市场。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Apple iPhone Air 2 机模曝光",
+      "summary": "机身更厚，配备后置双摄，暗示苹果继续细分 iPhone 产品线。",
+      "link": "https://www.ithome.com/1/043/836.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Apple Vision Pro 销售受限",
+      "summary": "受供应紧张影响，Apple 可能缩减 Vision Pro 销售规模。",
+      "link": "https://roadtovr.com/apple-vision-pro-scaled-back-store-availablity-discontinued/",
+      "comment": "",
+      "source": "roadtovr",
+      "region": "国外"
+    },
+    {
+      "title": "Apple 2027 未来产品路线图",
+      "summary": "预计2027年推出折叠 iPhone、Siri AI 与 OLED iPad Mini，展示长线创新布局。",
+      "link": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
+      "comment": "",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "Google 联手 Nvidia、Apple、Intel 推出 LiteRT 加速",
+      "summary": "跨平台端侧推理运行时提升 1.6 倍，降低功耗，助力 Gemma 4 本地大模型运行。",
+      "link": "https://www.ithome.com/1/043/801.htm",
+      "comment": "AI 推理性能提升，利好边缘设备生态。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "国家人形机器人产业标准体系指南发布",
+      "summary": "工信部等九部门制定 2028 年前完成 100 项关键标准的目标，推动机器人产业标准化。",
+      "link": "https://www.ithome.com/1/043/827.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 17.8
+}
