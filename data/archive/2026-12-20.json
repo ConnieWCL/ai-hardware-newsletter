@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-20",
+  "mode": "llm",
+  "candidates": 54,
+  "overview": [
+    "[国内] 华为Mate X8折叠屏旗舰发布，搭载麒麟9050 Pro，最高2TB存储，售价20999元。",
+    "[国内] 荣耀X90 Pro Max将采用天玑7550 Elite处理器，开启预约。",
+    "[国内] 魅族小方块首批5G机型完成入网，预计即将量产。",
+    "[国外] Samsung Galaxy Watch多款促销，最高降价42%，并在新版本Wallet中测试AI购物智能体。"
+  ],
+  "sections": [
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为Mate X8折叠屏手机 16GB+2TB 典藏版开售",
+          "summary": "华为推出Mate X8折叠屏旗舰，配备麒麟9050 Pro逻辑折叠芯片，16GB内存+2TB存储，支持四卡三待，售价20999元。",
+          "link": "https://www.ithome.com/1/044/697.htm",
+          "comment": "高端定位，存储容量领跑行业，价格仍在高端旗舰区间。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "荣耀X90 Pro Max将搭载天玑7550 Elite处理器",
+          "summary": "荣耀官方宣布X90 Pro Max采用天玑7550 Elite，主打高性能AI与摄影，已开启预约。",
+          "link": "https://www.ithome.com/1/044/659.htm",
+          "comment": "天玑系列提升AI算力，助力荣耀在中高端市场竞争。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "魅族小方块5G机型完成入网",
+          "summary": "魅族新设备“小方块”已通过5G网络认证，搭载Flyme AI OS，预计近期量产。",
+          "link": "https://www.ithome.com/1/044/641.htm",
+          "comment": "AI OS加持的轻量化机型，面向年轻消费群体。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Nomad推出Galaxy S26 Ultra皮革保护壳",
+          "summary": "Nomad为三星Galaxy S26 Ultra推出高质感真皮保护壳，针对高端Android用户，提升手感与防护。",
+          "link": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
+          "comment": "配件细分赛道继续深耕，满足高端用户的差异化需求。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy Watch多款促销，最高降价42%",
+          "summary": "多家零售平台推出Galaxy Watch特价，最低至229美元，适逢圣诞前发货。",
+          "link": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/",
+          "comment": "价格下调有望提升可穿戴设备渗透率。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Wallet测试AI购物智能体功能",
+          "summary": "三星在Wallet 7.0.22版本中试验“Agentic Commerce”，利用Bixby AI实现快速下单。",
+          "link": "https://www.ithome.com/1/044/673.htm",
+          "comment": "AI助力移动支付与电商闭环，提升用户粘性。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "斯坦福研究：Galaxy Watch对中重度睡眠呼吸暂停检测率94%",
+          "summary": "研究表明，三星Galaxy Watch在检测中重度睡眠呼吸暂停患者方面准确率达94%，验证可穿戴健康监测能力。",
+          "link": "https://www.ithome.com/1/044/663.htm",
+          "comment": "健康监测是可穿戴设备的重要增长点。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "赛迪顾问预测2027年中国AI核心产业规模达2.1万亿元",
+          "summary": "赛迪顾问在“2027年IT趋势”发布会上预测，中国AI核心产业规模将在2027年突破2.1万亿元。",
+          "link": "https://www.ithome.com/1/044/694.htm",
+          "comment": "巨大的市场规模预示AI硬件需求将持续增长。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "华为Mate X8折叠屏手机 16GB+2TB 典藏版开售",
+      "summary": "华为推出Mate X8折叠屏旗舰，配备麒麟9050 Pro逻辑折叠芯片，16GB内存+2TB存储，支持四卡三待，售价20999元。",
+      "link": "https://www.ithome.com/1/044/697.htm",
+      "comment": "高端定位，存储容量领跑行业，价格仍在高端旗舰区间。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "荣耀X90 Pro Max将搭载天玑7550 Elite处理器",
+      "summary": "荣耀官方宣布X90 Pro Max采用天玑7550 Elite，主打高性能AI与摄影，已开启预约。",
+      "link": "https://www.ithome.com/1/044/659.htm",
+      "comment": "天玑系列提升AI算力，助力荣耀在中高端市场竞争。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "魅族小方块5G机型完成入网",
+      "summary": "魅族新设备“小方块”已通过5G网络认证，搭载Flyme AI OS，预计近期量产。",
+      "link": "https://www.ithome.com/1/044/641.htm",
+      "comment": "AI OS加持的轻量化机型，面向年轻消费群体。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Nomad推出Galaxy S26 Ultra皮革保护壳",
+      "summary": "Nomad为三星Galaxy S26 Ultra推出高质感真皮保护壳，针对高端Android用户，提升手感与防护。",
+      "link": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
+      "comment": "配件细分赛道继续深耕，满足高端用户的差异化需求。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy Watch多款促销，最高降价42%",
+      "summary": "多家零售平台推出Galaxy Watch特价，最低至229美元，适逢圣诞前发货。",
+      "link": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/",
+      "comment": "价格下调有望提升可穿戴设备渗透率。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Wallet测试AI购物智能体功能",
+      "summary": "三星在Wallet 7.0.22版本中试验“Agentic Commerce”，利用Bixby AI实现快速下单。",
+      "link": "https://www.ithome.com/1/044/673.htm",
+      "comment": "AI助力移动支付与电商闭环，提升用户粘性。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "斯坦福研究：Galaxy Watch对中重度睡眠呼吸暂停检测率94%",
+      "summary": "研究表明，三星Galaxy Watch在检测中重度睡眠呼吸暂停患者方面准确率达94%，验证可穿戴健康监测能力。",
+      "link": "https://www.ithome.com/1/044/663.htm",
+      "comment": "健康监测是可穿戴设备的重要增长点。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "赛迪顾问预测2027年中国AI核心产业规模达2.1万亿元",
+      "summary": "赛迪顾问在“2027年IT趋势”发布会上预测，中国AI核心产业规模将在2027年突破2.1万亿元。",
+      "link": "https://www.ithome.com/1/044/694.htm",
+      "comment": "巨大的市场规模预示AI硬件需求将持续增长。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 31.9
+}
