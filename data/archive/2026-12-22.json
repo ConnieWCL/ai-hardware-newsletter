@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-22",
+  "mode": "llm",
+  "candidates": 82,
+  "overview": [
+    "[国内] 联想发布 11.6 英寸、449 克的掌上 Win11 折叠概念机，展示轻薄折叠 PC 方向。",
+    "[国外] 苹果首款带摄像头的 AirPods Pro 渲染图曝光，预示可视化耳机新形态。",
+    "[国外] Oura Ring Max 认证文件泄露，暗示高端健康监测指环即将上市。",
+    "[国外] Samsung 计划 2027 年推出首款 Android XR 眼镜，进军可穿戴 AR 市场。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "苹果首款“长眼睛”AirPods Pro 渲染图曝光",
+          "summary": "渲染视频显示 AirPods Pro 将内置摄像头，实现“看见”世界的功能，定位高端 AR 耳机。",
+          "link": "https://www.ithome.com/1/045/478.htm",
+          "comment": "若量产，将开启可穿戴摄像耳机新赛道。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Oura Ring Max 认证文件曝光",
+          "summary": "最新认证文件显示 Oura 将推出 Ring Max，预计搭载更高精度健康传感器，定位高端健康监测指环。",
+          "link": "https://www.androidauthority.com/oura-ring-max-charger-filing-3748800/",
+          "comment": "健康指环市场竞争加剧，关注供应链布局。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung 计划 2027 年发布 Android XR 眼镜",
+          "summary": "据 9to5Google 报道，Samsung 目标在 2027 年推出首款 Android XR 眼镜，配备高刷新率显示屏。",
+          "link": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+          "comment": "标志三星从手机向 XR 生态转型。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "联想 Yoga Foldable Concept 折叠概念机",
+          "summary": "联想展示 11.6 英寸、重量不足 449 克的 Windows 11 折叠概念机，主打轻便与多任务。",
+          "link": "https://www.ithome.com/1/045/439.htm",
+          "comment": "折叠 PC 进入轻薄化阶段，或影响传统笔记本布局。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "摩托罗拉首款阔折叠手机 Moto Razr X 真机图曝光",
+          "summary": "Moto Razr X 将于 1 月 7 日在中国上市，采用宽折叠屏幕设计，定位高端时尚折叠手机。",
+          "link": "https://www.ithome.com/1/045/454.htm",
+          "comment": "折叠手机竞争加剧，关注供应链成本。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Apple Vision Pro 27.3.1 正式版发布",
+          "summary": "Vision Pro 推送最新系统，修复若干网络与兼容性问题，提升用户体验。",
+          "link": "https://www.ithome.com/1/045/418.htm",
+          "comment": "持续迭代显示苹果在高端 MR 领域的投入。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung 与 Apple 2027 折叠手机出货目标缩减",
+          "summary": "两大厂商因供应链压力调整 2027 年折叠手机出货目标，暗示市场增长放缓。",
+          "link": "https://www.androidauthority.com/samsung-apple-foldable-phone-shipment-targets-2027-3748634/",
+          "comment": "折叠手机进入成熟期，需寻找差异化卖点。",
+          "source": "androidauthority",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "OpenAI GPT‑Ada 新模型击溃 Nvidia 软件护城河",
+          "summary": "GPT‑Ada 通过软件层面优化，降低 GPU 计算成本 7200 万美元，展示 AI 软件对硬件的逆向驱动。",
+          "link": "https://www.ithome.com/1/045/470.htm",
+          "comment": "对国内 GPU 供应链形成成本压力。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "苹果 iOS / iPadOS 27.3.1 正式版发布",
+          "summary": "本次更新修复 3 大安全漏洞，建议 iPhone 11 及后续机型尽快升级。",
+          "link": "https://www.ithome.com/1/045/423.htm",
+          "comment": "安全补丁提升设备可信度。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "多家手机厂商考虑取消充电器",
+          "summary": "在存储涨价与降本压力下，国内多家手机厂商计划在新机中不再随盒附送充电器。",
+          "link": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+          "comment": "此举可能伴随供应链裁员或招聘新供应链岗位。",
+          "source": "leiphone",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "苹果首款“长眼睛”AirPods Pro 渲染图曝光",
+      "summary": "渲染视频显示 AirPods Pro 将内置摄像头，实现“看见”世界的功能，定位高端 AR 耳机。",
+      "link": "https://www.ithome.com/1/045/478.htm",
+      "comment": "若量产，将开启可穿戴摄像耳机新赛道。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Oura Ring Max 认证文件曝光",
+      "summary": "最新认证文件显示 Oura 将推出 Ring Max，预计搭载更高精度健康传感器，定位高端健康监测指环。",
+      "link": "https://www.androidauthority.com/oura-ring-max-charger-filing-3748800/",
+      "comment": "健康指环市场竞争加剧，关注供应链布局。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung 计划 2027 年发布 Android XR 眼镜",
+      "summary": "据 9to5Google 报道，Samsung 目标在 2027 年推出首款 Android XR 眼镜，配备高刷新率显示屏。",
+      "link": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+      "comment": "标志三星从手机向 XR 生态转型。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "联想 Yoga Foldable Concept 折叠概念机",
+      "summary": "联想展示 11.6 英寸、重量不足 449 克的 Windows 11 折叠概念机，主打轻便与多任务。",
+      "link": "https://www.ithome.com/1/045/439.htm",
+      "comment": "折叠 PC 进入轻薄化阶段，或影响传统笔记本布局。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "摩托罗拉首款阔折叠手机 Moto Razr X 真机图曝光",
+      "summary": "Moto Razr X 将于 1 月 7 日在中国上市，采用宽折叠屏幕设计，定位高端时尚折叠手机。",
+      "link": "https://www.ithome.com/1/045/454.htm",
+      "comment": "折叠手机竞争加剧，关注供应链成本。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Apple Vision Pro 27.3.1 正式版发布",
+      "summary": "Vision Pro 推送最新系统，修复若干网络与兼容性问题，提升用户体验。",
+      "link": "https://www.ithome.com/1/045/418.htm",
+      "comment": "持续迭代显示苹果在高端 MR 领域的投入。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung 与 Apple 2027 折叠手机出货目标缩减",
+      "summary": "两大厂商因供应链压力调整 2027 年折叠手机出货目标，暗示市场增长放缓。",
+      "link": "https://www.androidauthority.com/samsung-apple-foldable-phone-shipment-targets-2027-3748634/",
+      "comment": "折叠手机进入成熟期，需寻找差异化卖点。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "OpenAI GPT‑Ada 新模型击溃 Nvidia 软件护城河",
+      "summary": "GPT‑Ada 通过软件层面优化，降低 GPU 计算成本 7200 万美元，展示 AI 软件对硬件的逆向驱动。",
+      "link": "https://www.ithome.com/1/045/470.htm",
+      "comment": "对国内 GPU 供应链形成成本压力。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "苹果 iOS / iPadOS 27.3.1 正式版发布",
+      "summary": "本次更新修复 3 大安全漏洞，建议 iPhone 11 及后续机型尽快升级。",
+      "link": "https://www.ithome.com/1/045/423.htm",
+      "comment": "安全补丁提升设备可信度。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "多家手机厂商考虑取消充电器",
+      "summary": "在存储涨价与降本压力下，国内多家手机厂商计划在新机中不再随盒附送充电器。",
+      "link": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+      "comment": "此举可能伴随供应链裁员或招聘新供应链岗位。",
+      "source": "leiphone",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 35.1
+}
