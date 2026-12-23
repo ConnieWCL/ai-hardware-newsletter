@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-23",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] 华为昇腾 950DT算力集群上线，助力AI算力服务",
+    "[国外] Meta推出光学全息头像，搭配Ray‑Ban Display智能眼镜",
+    "[国内] 华为Watch GT 7首款珍珠联名表带曝光",
+    "[国外] Honor或将推出MagSafe式磁吸无线充电方案"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Meta全息头像登陆Ray‑Ban Display智能眼镜",
+          "summary": "Meta在Ray‑Ban Display智能眼镜上推出光学全息化身，实现逼真3D头像实时投射，提升远程会议沉浸感。",
+          "link": "https://roadtovr.com/meta-photorealistic-avatars-ray-ban-display-vr-glasses/",
+          "comment": "对AR/VR社交有重要意义，或刺激硬件生态升级。",
+          "source": "roadtovr",
+          "region": "国外"
+        },
+        {
+          "title": "Neuralink盲视（Blindsight）准备首例人体植入",
+          "summary": "Elon Musk宣布Neuralink的视觉脑机接口已具备首例人体植入条件，等待监管批准。",
+          "link": "https://www.ithome.com/1/046/010.htm",
+          "comment": "脑机接口进入临床阶段，长远看将带动相关芯片与传感器供应链需求。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Honor或将推出MagSafe式磁吸无线充电",
+          "summary": "泄漏信息称Honor旗舰机型将采用类似Apple MagSafe的磁吸式无线充电方案，提升充电定位与配件生态。",
+          "link": "https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/",
+          "comment": "对Android高端手机的配件竞争格局是一次重要布局。",
+          "source": "androidauthority",
+          "region": "国外"
+        },
+        {
+          "title": "Motorola AI Pin配备自动镜头遮盖",
+          "summary": "Motorola新款AI Pin佩戴式设备泄露，配有物理遮盖以保护摄像头隐私，支持4K视频与AI功能。",
+          "link": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+          "comment": "隐私保护设计或成为可穿戴AI设备的标配。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Apple iPhone Duo折叠屏保养指南",
+          "summary": "Apple官方发布iPhone Duo折叠屏保养文档，强调不撕除自带保护膜，提供铰链与屏幕清洁建议。",
+          "link": "https://www.ithome.com/1/045/989.htm",
+          "comment": "折叠屏保养细节对用户体验与产品寿命至关重要。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为昇腾 950DT算力集群在无锡上线",
+          "summary": "搭载昇腾 950DT芯片的算力集群正式投产，已完成DeepSeek、Kimi模型适配，面向AI产业提供高效算力。",
+          "link": "https://www.ithome.com/1/045/995.htm",
+          "comment": "强化华为在AI基础设施的布局，利好本地算力服务商。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为Watch GT 7首款珍珠联名表带曝光",
+          "summary": "华为Watch GT 7将推出与HELAS珠宝品牌合作的珍珠表带，提供自然花园·山茶花等多款时尚配件。",
+          "link": "https://www.ithome.com/1/046/040.htm",
+          "comment": "通过高端联名提升智能手表的时尚属性。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "OPPO Pad 5 Pro平板颜色命名调整",
+          "summary": "OPPO将Pad 5 Pro的颜色名称从晨曦金/摩卡棕/莫奈紫改为金色/棕色/紫色，搭载骁龙8至尊版芯片与13.2英寸3.4K屏。",
+          "link": "https://www.ithome.com/1/045/988.htm",
+          "comment": "细节调整体现品牌对产品定位的持续打磨。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy S26 Ultra实测运行iOS 27",
+          "summary": "外媒在Galaxy S26 Ultra上成功运行iOS 27系统，展示跨平台兼容性与硬件潜力。",
+          "link": "https://www.ithome.com/1/046/027.htm",
+          "comment": "标志性跨系统实验，可能预示未来软硬件合作方向。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "HUAWEI Pura X Max折叠手机评测",
+          "summary": "华为宽幅折叠手机Pura X Max拥有强劲铰链与摄像头组合，但在竞争激烈的折叠市场仍需差异化。",
+          "link": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
+          "comment": "国内品牌在高端折叠领域的持续发力。",
+          "source": "androidauthority",
+          "region": "国内"
+        },
+        {
+          "title": "Snapdragon 6 Gen 5芯片在Moto G68跑分曝光",
+          "summary": "Moto G68搭载Snapdragon 6 Gen 5，GeekBench多核成绩比G67提升约60%，显示新芯片性能提升显著。",
+          "link": "https://www.ithome.com/1/046/036.htm",
+          "comment": "新一代中端芯片的性能提升将推动整机成本/功耗优化。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "2nm骁龙折叠工程机电池规格泄露",
+          "summary": "消息称搭载2nm骁龙处理器的阔折叠工程机使用7K开头的大容量电池，主打超平整无感折痕。",
+          "link": "https://www.ithome.com/1/045/996.htm",
+          "comment": "极致工艺的折叠屏手机将进一步压缩厚度与提升续航。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Meta全息头像登陆Ray‑Ban Display智能眼镜",
+      "summary": "Meta在Ray‑Ban Display智能眼镜上推出光学全息化身，实现逼真3D头像实时投射，提升远程会议沉浸感。",
+      "link": "https://roadtovr.com/meta-photorealistic-avatars-ray-ban-display-vr-glasses/",
+      "comment": "对AR/VR社交有重要意义，或刺激硬件生态升级。",
+      "source": "roadtovr",
+      "region": "国外"
+    },
+    {
+      "title": "Neuralink盲视（Blindsight）准备首例人体植入",
+      "summary": "Elon Musk宣布Neuralink的视觉脑机接口已具备首例人体植入条件，等待监管批准。",
+      "link": "https://www.ithome.com/1/046/010.htm",
+      "comment": "脑机接口进入临床阶段，长远看将带动相关芯片与传感器供应链需求。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Honor或将推出MagSafe式磁吸无线充电",
+      "summary": "泄漏信息称Honor旗舰机型将采用类似Apple MagSafe的磁吸式无线充电方案，提升充电定位与配件生态。",
+      "link": "https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/",
+      "comment": "对Android高端手机的配件竞争格局是一次重要布局。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "Motorola AI Pin配备自动镜头遮盖",
+      "summary": "Motorola新款AI Pin佩戴式设备泄露，配有物理遮盖以保护摄像头隐私，支持4K视频与AI功能。",
+      "link": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "comment": "隐私保护设计或成为可穿戴AI设备的标配。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Apple iPhone Duo折叠屏保养指南",
+      "summary": "Apple官方发布iPhone Duo折叠屏保养文档，强调不撕除自带保护膜，提供铰链与屏幕清洁建议。",
+      "link": "https://www.ithome.com/1/045/989.htm",
+      "comment": "折叠屏保养细节对用户体验与产品寿命至关重要。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "华为昇腾 950DT算力集群在无锡上线",
+      "summary": "搭载昇腾 950DT芯片的算力集群正式投产，已完成DeepSeek、Kimi模型适配，面向AI产业提供高效算力。",
+      "link": "https://www.ithome.com/1/045/995.htm",
+      "comment": "强化华为在AI基础设施的布局，利好本地算力服务商。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为Watch GT 7首款珍珠联名表带曝光",
+      "summary": "华为Watch GT 7将推出与HELAS珠宝品牌合作的珍珠表带，提供自然花园·山茶花等多款时尚配件。",
+      "link": "https://www.ithome.com/1/046/040.htm",
+      "comment": "通过高端联名提升智能手表的时尚属性。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "OPPO Pad 5 Pro平板颜色命名调整",
+      "summary": "OPPO将Pad 5 Pro的颜色名称从晨曦金/摩卡棕/莫奈紫改为金色/棕色/紫色，搭载骁龙8至尊版芯片与13.2英寸3.4K屏。",
+      "link": "https://www.ithome.com/1/045/988.htm",
+      "comment": "细节调整体现品牌对产品定位的持续打磨。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy S26 Ultra实测运行iOS 27",
+      "summary": "外媒在Galaxy S26 Ultra上成功运行iOS 27系统，展示跨平台兼容性与硬件潜力。",
+      "link": "https://www.ithome.com/1/046/027.htm",
+      "comment": "标志性跨系统实验，可能预示未来软硬件合作方向。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "HUAWEI Pura X Max折叠手机评测",
+      "summary": "华为宽幅折叠手机Pura X Max拥有强劲铰链与摄像头组合，但在竞争激烈的折叠市场仍需差异化。",
+      "link": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
+      "comment": "国内品牌在高端折叠领域的持续发力。",
+      "source": "androidauthority",
+      "region": "国内"
+    },
+    {
+      "title": "Snapdragon 6 Gen 5芯片在Moto G68跑分曝光",
+      "summary": "Moto G68搭载Snapdragon 6 Gen 5，GeekBench多核成绩比G67提升约60%，显示新芯片性能提升显著。",
+      "link": "https://www.ithome.com/1/046/036.htm",
+      "comment": "新一代中端芯片的性能提升将推动整机成本/功耗优化。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "2nm骁龙折叠工程机电池规格泄露",
+      "summary": "消息称搭载2nm骁龙处理器的阔折叠工程机使用7K开头的大容量电池，主打超平整无感折痕。",
+      "link": "https://www.ithome.com/1/045/996.htm",
+      "comment": "极致工艺的折叠屏手机将进一步压缩厚度与提升续航。",
+      "source": "ithome",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 71.9
+}
