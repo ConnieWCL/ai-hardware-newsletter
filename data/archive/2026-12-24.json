@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-24",
+  "mode": "llm",
+  "candidates": 100,
+  "overview": [
+    "[国内] OPPO 云雀阔折叠手机试产，双电芯 6770mAh 电池，搭载北斗卫星通信与 AI 新玩法。",
+    "[国内] 华为 nova 17 View 直板阔屏手机开启预订，定位高性价比全场景旗舰。",
+    "[国外] Friend AI 吊坠推出月费 999 美元的 AI 伴侣服务，支持网页浏览与代购。",
+    "[国外] Motorola Moto AI Pin 采用自动镜头遮盖，提供 4K 摄像与隐私保护。"
+  ],
+  "sections": [
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "OPPO 阔折叠新机“云雀”试产",
+          "summary": "双电芯 4560+2210mAh 组合，标称 7000mAh，支持北斗卫星通信与 AI 新功能。",
+          "link": "https://www.ithome.com/1/046/653.htm",
+          "comment": "大容量电池与卫星通话是差异化卖点。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为 nova 17 View 开启预订",
+          "summary": "全新阔直板手机，定位“一握便阔”，主打全场景体验与性价比。",
+          "link": "https://www.ithome.com/1/046/657.htm",
+          "comment": "抢占中高端直板市场的关键布局。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Fit4 健身手环泄露",
+          "summary": "1.7 英寸 AMOLED 屏，237mAh 电池，定位低价入门级健康监测。",
+          "link": "https://www.ithome.com/1/046/639.htm",
+          "comment": "小尺寸与低功耗是其竞争优势。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Friend AI 吊坠月费 999 美元",
+          "summary": "AI 佩戴式伴侣，提供网页浏览、购物代办等功能，采用订阅制。",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "comment": "高价订阅模式或限制大众接受度。",
+          "source": "the-verge",
+          "region": "国外"
+        },
+        {
+          "title": "Motorola Moto AI Pin 自动镜头遮盖",
+          "summary": "可穿戴 AI 设备，配备 4K 摄像头和物理遮盖，支持隐私保护。",
+          "link": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+          "comment": "摄像+AI 结合，面向新兴可穿戴市场。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Aivela Ring Pro 智能戒指",
+          "summary": "售价 249 美元，提供全套健康监测并集成 Google Health Connect，无订阅费用。",
+          "link": "https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/",
+          "comment": "价格亲民，功能完整，竞争力强。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Neuralink 完成首例脑机接口植入手术",
+          "summary": "马斯克旗下公司实现关键性临床研究首例手术，标志人机交互进入实用阶段。",
+          "link": "https://www.ithome.com/1/046/637.htm",
+          "comment": "对神经接口产业链招聘有正面信号。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？",
+          "summary": "在 GAIR 2026 大会上指出，当前主控芯片在算力、功耗与 NPU 效率上仍有提升空间。",
+          "link": "https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
+          "comment": "对 AI 芯片研发团队招聘需求形成暗示。",
+          "source": "leiphone",
+          "region": "国内"
+        },
+        {
+          "title": "HUAWEI Pura X Max 评测",
+          "summary": "华为宽折叠手机搭载强劲摄像系统与新型铰链，但在功耗控制上仍有挑战。",
+          "link": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
+          "comment": "折叠屏功耗优化仍是技术瓶颈。",
+          "source": "androidauthority",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "OPPO 阔折叠新机“云雀”试产",
+      "summary": "双电芯 4560+2210mAh 组合，标称 7000mAh，支持北斗卫星通信与 AI 新功能。",
+      "link": "https://www.ithome.com/1/046/653.htm",
+      "comment": "大容量电池与卫星通话是差异化卖点。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为 nova 17 View 开启预订",
+      "summary": "全新阔直板手机，定位“一握便阔”，主打全场景体验与性价比。",
+      "link": "https://www.ithome.com/1/046/657.htm",
+      "comment": "抢占中高端直板市场的关键布局。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Fit4 健身手环泄露",
+      "summary": "1.7 英寸 AMOLED 屏，237mAh 电池，定位低价入门级健康监测。",
+      "link": "https://www.ithome.com/1/046/639.htm",
+      "comment": "小尺寸与低功耗是其竞争优势。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Friend AI 吊坠月费 999 美元",
+      "summary": "AI 佩戴式伴侣，提供网页浏览、购物代办等功能，采用订阅制。",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "comment": "高价订阅模式或限制大众接受度。",
+      "source": "the-verge",
+      "region": "国外"
+    },
+    {
+      "title": "Motorola Moto AI Pin 自动镜头遮盖",
+      "summary": "可穿戴 AI 设备，配备 4K 摄像头和物理遮盖，支持隐私保护。",
+      "link": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "comment": "摄像+AI 结合，面向新兴可穿戴市场。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Aivela Ring Pro 智能戒指",
+      "summary": "售价 249 美元，提供全套健康监测并集成 Google Health Connect，无订阅费用。",
+      "link": "https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/",
+      "comment": "价格亲民，功能完整，竞争力强。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Neuralink 完成首例脑机接口植入手术",
+      "summary": "马斯克旗下公司实现关键性临床研究首例手术，标志人机交互进入实用阶段。",
+      "link": "https://www.ithome.com/1/046/637.htm",
+      "comment": "对神经接口产业链招聘有正面信号。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？",
+      "summary": "在 GAIR 2026 大会上指出，当前主控芯片在算力、功耗与 NPU 效率上仍有提升空间。",
+      "link": "https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
+      "comment": "对 AI 芯片研发团队招聘需求形成暗示。",
+      "source": "leiphone",
+      "region": "国内"
+    },
+    {
+      "title": "HUAWEI Pura X Max 评测",
+      "summary": "华为宽折叠手机搭载强劲摄像系统与新型铰链，但在功耗控制上仍有挑战。",
+      "link": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
+      "comment": "折叠屏功耗优化仍是技术瓶颈。",
+      "source": "androidauthority",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 41.9
+}
