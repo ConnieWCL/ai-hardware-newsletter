@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-26",
+  "mode": "llm",
+  "candidates": 36,
+  "overview": [
+    "[国内] 小米雷军称10年内不造摩托车，聚焦AI算力布局；",
+    "[国内] 沐曦股份副总裁称国产算力已跨“可用”关口，2027供应链紧张；",
+    "[国外] 英国Humanoid人形机器人将赴德国舍弗勒工厂每日运行16小时；",
+    "[国外] Samsung Galaxy Fit4健康手环曝光，1.7英寸屏幕+237mAh电池；"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "Humanoid 人形机器人进入德国舍弗勒工厂",
+          "summary": "英国初创公司Humanoid的人形机器人将于下月进入德国汽车零部件供应商舍弗勒的两座工厂，进行为期3至6个月的试用，每天需稳定运行16小时。",
+          "link": "https://www.ithome.com/1/047/770.htm",
+          "comment": "显示人形机器人在工业场景的落地可行性，适合关注AI硬件在制造业的应用。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "iQOO 16R 中屏性能旗舰即将发布",
+          "summary": "iQOO 16R 将于1月登场，配备6.59英寸185Hz中屏、9100mAh大电池，搭载独家定制天玑9600M竞速版芯片，定位高性能游戏旗舰。",
+          "link": "https://www.ithome.com/1/047/757.htm",
+          "comment": "大电池与高刷新率屏幕凸显国产旗舰在续航与体验上的突破。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "阿维塔 T09 技术发布会定档",
+          "summary": "阿维塔宣布T09概念车技术发布会将于12月29日举行，预计披露更多AI驾驶与算力平台细节，华为乾崑参与联合设计。",
+          "link": "https://www.ithome.com/1/047/743.htm",
+          "comment": "华为深度参与智能汽车技术，体现AI硬件生态向车载渗透。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Fit4 健康手环渲染图曝光",
+          "summary": "三星Galaxy Fit4配备1.7英寸AMOLED屏幕和237mAh电池，主打轻薄健康监测，预计定位中高端可穿戴市场。",
+          "link": "https://www.ithome.com/1/047/765.htm",
+          "comment": "屏幕尺寸升级显示可穿戴设备功能多元化趋势。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung 与《碧蓝幻想》联名存储硬件礼盒",
+          "summary": "三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒，内含9100 PRO固态硬盘，面向游戏玩家与收藏爱好者。",
+          "link": "https://www.ithome.com/1/047/755.htm",
+          "comment": "跨界营销提升硬件品牌曝光，适合关注AI加速存储方案。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Apple iPhone 20 Pro 四曲面盖板曝光",
+          "summary": "据IT早报，iPhone 20 Pro的四曲面玻璃盖板已被泄露，暗示苹果在高端机型上继续追求极致工艺与视觉体验。",
+          "link": "https://www.ithome.com/1/047/773.htm",
+          "comment": "高端手机工艺升级对AI芯片散热与功耗管理提出更高要求。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "国产算力已跨“可用”关口",
+          "summary": "沐曦股份副总裁孙国梁称国产芯片已能承担主流模型推理任务，算力供给进入实用阶段，2027年供应链将极度紧张。",
+          "link": "https://www.ithome.com/1/047/741.htm",
+          "comment": "对AI硬件研发者而言，国产芯片的可用性提升意味着成本下降与本土化供应。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Nvidia 开源 nano-code2video AI 智能体",
+          "summary": "Nvidia 研究员发布开源 AI 智能体 nano-code2video，可通过代码直接生成可编辑的3D场景，为AI创作与仿真提供新工具。",
+          "link": "https://www.ithome.com/1/047/775.htm",
+          "comment": "开源工具降低3D内容生成门槛，助力AI硬件在创意产业的落地。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Humanoid 人形机器人进入德国舍弗勒工厂",
+      "summary": "英国初创公司Humanoid的人形机器人将于下月进入德国汽车零部件供应商舍弗勒的两座工厂，进行为期3至6个月的试用，每天需稳定运行16小时。",
+      "link": "https://www.ithome.com/1/047/770.htm",
+      "comment": "显示人形机器人在工业场景的落地可行性，适合关注AI硬件在制造业的应用。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "iQOO 16R 中屏性能旗舰即将发布",
+      "summary": "iQOO 16R 将于1月登场，配备6.59英寸185Hz中屏、9100mAh大电池，搭载独家定制天玑9600M竞速版芯片，定位高性能游戏旗舰。",
+      "link": "https://www.ithome.com/1/047/757.htm",
+      "comment": "大电池与高刷新率屏幕凸显国产旗舰在续航与体验上的突破。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "阿维塔 T09 技术发布会定档",
+      "summary": "阿维塔宣布T09概念车技术发布会将于12月29日举行，预计披露更多AI驾驶与算力平台细节，华为乾崑参与联合设计。",
+      "link": "https://www.ithome.com/1/047/743.htm",
+      "comment": "华为深度参与智能汽车技术，体现AI硬件生态向车载渗透。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Fit4 健康手环渲染图曝光",
+      "summary": "三星Galaxy Fit4配备1.7英寸AMOLED屏幕和237mAh电池，主打轻薄健康监测，预计定位中高端可穿戴市场。",
+      "link": "https://www.ithome.com/1/047/765.htm",
+      "comment": "屏幕尺寸升级显示可穿戴设备功能多元化趋势。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung 与《碧蓝幻想》联名存储硬件礼盒",
+      "summary": "三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒，内含9100 PRO固态硬盘，面向游戏玩家与收藏爱好者。",
+      "link": "https://www.ithome.com/1/047/755.htm",
+      "comment": "跨界营销提升硬件品牌曝光，适合关注AI加速存储方案。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Apple iPhone 20 Pro 四曲面盖板曝光",
+      "summary": "据IT早报，iPhone 20 Pro的四曲面玻璃盖板已被泄露，暗示苹果在高端机型上继续追求极致工艺与视觉体验。",
+      "link": "https://www.ithome.com/1/047/773.htm",
+      "comment": "高端手机工艺升级对AI芯片散热与功耗管理提出更高要求。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "国产算力已跨“可用”关口",
+      "summary": "沐曦股份副总裁孙国梁称国产芯片已能承担主流模型推理任务，算力供给进入实用阶段，2027年供应链将极度紧张。",
+      "link": "https://www.ithome.com/1/047/741.htm",
+      "comment": "对AI硬件研发者而言，国产芯片的可用性提升意味着成本下降与本土化供应。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Nvidia 开源 nano-code2video AI 智能体",
+      "summary": "Nvidia 研究员发布开源 AI 智能体 nano-code2video，可通过代码直接生成可编辑的3D场景，为AI创作与仿真提供新工具。",
+      "link": "https://www.ithome.com/1/047/775.htm",
+      "comment": "开源工具降低3D内容生成门槛，助力AI硬件在创意产业的落地。",
+      "source": "ithome",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 12.3
+}
