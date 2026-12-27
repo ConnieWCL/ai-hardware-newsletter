@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-27",
+  "mode": "llm",
+  "candidates": 37,
+  "overview": [
+    "[国内] 华为 nova 17 View 最高 12GB+1TB 规格开启预订，定位高端阔直板旗舰。",
+    "[国外] 苹果 iPhone Duo 折叠屏首周销量突破 68 万台，国行起售价 15,999 元。",
+    "[国内] 荣耀 Life FlyClip 3 开放式蓝牙耳机 43 小时续航，售价 349 元。",
+    "[国外] Samsung Galaxy S27 Ultra 泄露全新配色，预计二月发布。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "三星人形机器人将在 CES 2027 跳 K‑POP 舞",
+          "summary": "三星将在明年 CES 展示自主研发的人形机器人，配合专业编舞师进行 K‑POP 舞蹈表演，凸显机器人娱乐交互能力。",
+          "link": "https://www.ithome.com/1/047/960.htm",
+          "comment": "展示 AI 体感与动作生成技术的前沿应用。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "天马 AI 机器人智面屏 CES 2027 全球首发",
+          "summary": "天马微电子推出专为机器人设计的柔性曲面 OLED 显示屏，支持头部曲面造型，将在 CES 2027 首次亮相。",
+          "link": "https://www.ithome.com/1/047/975.htm",
+          "comment": "为机器人提供高分辨率、低功耗显示方案。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格",
+          "summary": "华为 nova 17 View 于 12 月 24 日开启预订，提供最高 12GB RAM 与 1TB 存储，定位高端阔直板旗舰。",
+          "link": "https://www.ithome.com/1/048/025.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为 Mate 80/Pro 系列官方翻新机上市，起价 4199 元",
+          "summary": "华为官方推出 Mate 80、Mate 80 Pro、Mate 80 Pro Max、Mate 80 RS 非凡大师四款翻新机，售价比新品低 1200~2300 元，提供性价比升级。",
+          "link": "https://www.ithome.com/1/047/990.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "荣耀 Life FlyClip 3 开放式蓝牙耳机发售，43 小时续航，349 元",
+          "summary": "荣耀推出轻量化开放式耳机，主打“空气感佩戴”，续航 43 小时，定位年轻消费群体。",
+          "link": "https://www.ithome.com/1/047/997.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
+          "summary": "截至 2026 年第 50 周，iPhone Duo 折叠屏手机累计销量约 68.78 万台，国行起售价 15,999 元。",
+          "link": "https://www.ithome.com/1/048/016.htm",
+          "comment": "",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy S27 Ultra 泄露配色，预计二月发布",
+          "summary": "新泄露图片显示 Galaxy S27 Ultra 将采用类似 iPhone 18 Pro 的配色方案，预计二月正式发布。",
+          "link": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Google Store 最后一次 Pixel 11 与 Pixel Watch 5 假日促销",
+          "summary": "美国 Google Store 于本周日结束 Pixel 11 与 Pixel Watch 5 的假日特价，标志该系列进入清仓阶段。",
+          "link": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Google 展示历代 Pixel 内部壁纸",
+          "summary": "Google 发布所有 Pixel 机型内部结构壁纸，供用户欣赏每代产品的硬件布局。",
+          "link": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
+          "comment": "",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Apple 将开放产品定制服务，提供刻字等个性化选项",
+          "summary": "Apple 官方指南公布多款产品的定制方式，包括刻字、配色等，提升用户个性化体验。",
+          "link": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+          "comment": "",
+          "source": "engadget",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "苹果 MacBook 全机型更换触屏时间预测",
+          "summary": "外媒预测苹果将在 2024 秋季推出首款触屏 MacBook Pro，后续全系机型将在 2029 年后完成触屏化。",
+          "link": "https://www.ithome.com/1/048/006.htm",
+          "comment": "触屏化将提升笔记本交互体验，但成本上升可能导致售价上调。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "A12Z iPad Pro 变身 Mac：成功移植 macOS 27.3.1",
+          "summary": "开发者让 2020 款 A12Z iPad Pro 原生运行 macOS Golden Gate 27.3.1，支持 Apple Pencil 与 120Hz 刷新率。",
+          "link": "https://www.ithome.com/1/047/996.htm",
+          "comment": "展示了 ARM 芯片跨系统兼容的潜力。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "三星人形机器人将在 CES 2027 跳 K‑POP 舞",
+      "summary": "三星将在明年 CES 展示自主研发的人形机器人，配合专业编舞师进行 K‑POP 舞蹈表演，凸显机器人娱乐交互能力。",
+      "link": "https://www.ithome.com/1/047/960.htm",
+      "comment": "展示 AI 体感与动作生成技术的前沿应用。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "天马 AI 机器人智面屏 CES 2027 全球首发",
+      "summary": "天马微电子推出专为机器人设计的柔性曲面 OLED 显示屏，支持头部曲面造型，将在 CES 2027 首次亮相。",
+      "link": "https://www.ithome.com/1/047/975.htm",
+      "comment": "为机器人提供高分辨率、低功耗显示方案。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格",
+      "summary": "华为 nova 17 View 于 12 月 24 日开启预订，提供最高 12GB RAM 与 1TB 存储，定位高端阔直板旗舰。",
+      "link": "https://www.ithome.com/1/048/025.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为 Mate 80/Pro 系列官方翻新机上市，起价 4199 元",
+      "summary": "华为官方推出 Mate 80、Mate 80 Pro、Mate 80 Pro Max、Mate 80 RS 非凡大师四款翻新机，售价比新品低 1200~2300 元，提供性价比升级。",
+      "link": "https://www.ithome.com/1/047/990.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "荣耀 Life FlyClip 3 开放式蓝牙耳机发售，43 小时续航，349 元",
+      "summary": "荣耀推出轻量化开放式耳机，主打“空气感佩戴”，续航 43 小时，定位年轻消费群体。",
+      "link": "https://www.ithome.com/1/047/997.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
+      "summary": "截至 2026 年第 50 周，iPhone Duo 折叠屏手机累计销量约 68.78 万台，国行起售价 15,999 元。",
+      "link": "https://www.ithome.com/1/048/016.htm",
+      "comment": "",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy S27 Ultra 泄露配色，预计二月发布",
+      "summary": "新泄露图片显示 Galaxy S27 Ultra 将采用类似 iPhone 18 Pro 的配色方案，预计二月正式发布。",
+      "link": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Google Store 最后一次 Pixel 11 与 Pixel Watch 5 假日促销",
+      "summary": "美国 Google Store 于本周日结束 Pixel 11 与 Pixel Watch 5 的假日特价，标志该系列进入清仓阶段。",
+      "link": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Google 展示历代 Pixel 内部壁纸",
+      "summary": "Google 发布所有 Pixel 机型内部结构壁纸，供用户欣赏每代产品的硬件布局。",
+      "link": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
+      "comment": "",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Apple 将开放产品定制服务，提供刻字等个性化选项",
+      "summary": "Apple 官方指南公布多款产品的定制方式，包括刻字、配色等，提升用户个性化体验。",
+      "link": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+      "comment": "",
+      "source": "engadget",
+      "region": "国外"
+    },
+    {
+      "title": "苹果 MacBook 全机型更换触屏时间预测",
+      "summary": "外媒预测苹果将在 2024 秋季推出首款触屏 MacBook Pro，后续全系机型将在 2029 年后完成触屏化。",
+      "link": "https://www.ithome.com/1/048/006.htm",
+      "comment": "触屏化将提升笔记本交互体验，但成本上升可能导致售价上调。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "A12Z iPad Pro 变身 Mac：成功移植 macOS 27.3.1",
+      "summary": "开发者让 2020 款 A12Z iPad Pro 原生运行 macOS Golden Gate 27.3.1，支持 Apple Pencil 与 120Hz 刷新率。",
+      "link": "https://www.ithome.com/1/047/996.htm",
+      "comment": "展示了 ARM 芯片跨系统兼容的潜力。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 14.1
+}
