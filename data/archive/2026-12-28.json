@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-28",
+  "mode": "llm",
+  "candidates": 41,
+  "overview": [
+    "[国内] 华为麒麟芯片回归，标志自主可控芯片布局加速。",
+    "[国内] 百度昆仑芯启动抗辐射改造，布局太空算力。",
+    "[国外] Samsung Galaxy Z Fold 9 将重新支持 S Pen，提升生产力。",
+    "[国外] Samsung Galaxy S27 Ultra 泄漏新配色，预示高端机型多样化。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "智元机器人 NORA 超拟人智能机器人",
+          "summary": "全球首个具身偶像机器人，具柔软与刚毅的双重特性，定位高端AI陪伴玩具。",
+          "link": "https://www.ithome.com/1/048/237.htm",
+          "comment": "适合AI硬件方向的产品经理关注其软硬件协同设计。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "法拉第未来 CES 2027 机器人新品——“杀手级”机器狗",
+          "summary": "FF Robotics 将在2027年CES首秀高性能机器狗，面向工业与消费场景。",
+          "link": "https://www.ithome.com/1/048/292.htm",
+          "comment": "机器狗是AI硬件新赛道，值得关注供应链与感知算法。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "vivo Y700 Pro Max 耐用科技旗舰",
+          "summary": "采用超耐摔微晶玻璃，内置手电筒功能，定位耐用高性价比旗舰，预计1月5日上市。",
+          "link": "https://www.ithome.com/1/048/297.htm",
+          "comment": "强调硬件耐用性，可作为耐用型AI摄像头的参考。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "小鹏极睿智芯与斯年智驾、均联智行合作开发 L4 级重载物理 AI 解决方案",
+          "summary": "基于小鹏图灵 AI 芯片，联合打造高算力域控制器，面向自动驾驶 L4 级别。",
+          "link": "https://www.ithome.com/1/048/293.htm",
+          "comment": "AI 芯片算力提升对车载 AI 硬件研发意义重大。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为麒麟芯片回归计划",
+          "summary": "华为高层透露麒麟芯片将在2023年Mate 60上市，实现自主可控的半导体供应链。",
+          "link": "https://www.ithome.com/1/048/252.htm",
+          "comment": "国产芯片回归为本土AI硬件提供更稳定的算力来源。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Z Fold 9 系列重新支持 S Pen 手写笔",
+          "summary": "折叠屏旗舰将恢复 S Pen 支持，提升笔记与绘图体验，预计2027年上半年发布。",
+          "link": "https://www.ithome.com/1/048/268.htm",
+          "comment": "折叠屏+手写笔组合为移动AI交互提供新场景。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy XCover 8 三防手机搭载 Snapdragon 4 Gen 6 芯片",
+          "summary": "新款三防机采用尚未发布的高通 Snapdragon 4 Gen 6，主打耐用与低功耗。",
+          "link": "https://www.ithome.com/1/048/280.htm",
+          "comment": "高通新芯片的功耗表现值得关注。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy S27 Ultra 颜色泄漏",
+          "summary": "最新泄漏显示 S27 Ultra 将推出多款 iPhone 18 Pro 类似配色，预计二月发布。",
+          "link": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+          "comment": "配色多样化体现高端机型的差异化竞争。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "福布斯预测 Apple 将于 2027 年 3 月发布 iPhone 18/18e",
+          "summary": "预测新一代 iPhone 将在 2027 年 3 月 1 日发布，3 月 12 日开启首销。",
+          "link": "https://www.ithome.com/1/048/294.htm",
+          "comment": "iPhone 18 可能搭载新一代 AI 加速器，对比国产芯片有参考价值。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "百度昆仑芯抗辐射改造计划",
+          "summary": "联合多家太空算力公司，对昆仑芯进行抗辐射改造，预计2027年下半年验证。",
+          "link": "https://www.ithome.com/1/048/254.htm",
+          "comment": "太空级别的芯片可靠性提升，对高可靠 AI 硬件有启示。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "智元机器人 NORA 超拟人智能机器人",
+      "summary": "全球首个具身偶像机器人，具柔软与刚毅的双重特性，定位高端AI陪伴玩具。",
+      "link": "https://www.ithome.com/1/048/237.htm",
+      "comment": "适合AI硬件方向的产品经理关注其软硬件协同设计。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "法拉第未来 CES 2027 机器人新品——“杀手级”机器狗",
+      "summary": "FF Robotics 将在2027年CES首秀高性能机器狗，面向工业与消费场景。",
+      "link": "https://www.ithome.com/1/048/292.htm",
+      "comment": "机器狗是AI硬件新赛道，值得关注供应链与感知算法。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "vivo Y700 Pro Max 耐用科技旗舰",
+      "summary": "采用超耐摔微晶玻璃，内置手电筒功能，定位耐用高性价比旗舰，预计1月5日上市。",
+      "link": "https://www.ithome.com/1/048/297.htm",
+      "comment": "强调硬件耐用性，可作为耐用型AI摄像头的参考。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "小鹏极睿智芯与斯年智驾、均联智行合作开发 L4 级重载物理 AI 解决方案",
+      "summary": "基于小鹏图灵 AI 芯片，联合打造高算力域控制器，面向自动驾驶 L4 级别。",
+      "link": "https://www.ithome.com/1/048/293.htm",
+      "comment": "AI 芯片算力提升对车载 AI 硬件研发意义重大。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为麒麟芯片回归计划",
+      "summary": "华为高层透露麒麟芯片将在2023年Mate 60上市，实现自主可控的半导体供应链。",
+      "link": "https://www.ithome.com/1/048/252.htm",
+      "comment": "国产芯片回归为本土AI硬件提供更稳定的算力来源。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Z Fold 9 系列重新支持 S Pen 手写笔",
+      "summary": "折叠屏旗舰将恢复 S Pen 支持，提升笔记与绘图体验，预计2027年上半年发布。",
+      "link": "https://www.ithome.com/1/048/268.htm",
+      "comment": "折叠屏+手写笔组合为移动AI交互提供新场景。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy XCover 8 三防手机搭载 Snapdragon 4 Gen 6 芯片",
+      "summary": "新款三防机采用尚未发布的高通 Snapdragon 4 Gen 6，主打耐用与低功耗。",
+      "link": "https://www.ithome.com/1/048/280.htm",
+      "comment": "高通新芯片的功耗表现值得关注。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy S27 Ultra 颜色泄漏",
+      "summary": "最新泄漏显示 S27 Ultra 将推出多款 iPhone 18 Pro 类似配色，预计二月发布。",
+      "link": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+      "comment": "配色多样化体现高端机型的差异化竞争。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "福布斯预测 Apple 将于 2027 年 3 月发布 iPhone 18/18e",
+      "summary": "预测新一代 iPhone 将在 2027 年 3 月 1 日发布，3 月 12 日开启首销。",
+      "link": "https://www.ithome.com/1/048/294.htm",
+      "comment": "iPhone 18 可能搭载新一代 AI 加速器，对比国产芯片有参考价值。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "百度昆仑芯抗辐射改造计划",
+      "summary": "联合多家太空算力公司，对昆仑芯进行抗辐射改造，预计2027年下半年验证。",
+      "link": "https://www.ithome.com/1/048/254.htm",
+      "comment": "太空级别的芯片可靠性提升，对高可靠 AI 硬件有启示。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 21.1
+}
