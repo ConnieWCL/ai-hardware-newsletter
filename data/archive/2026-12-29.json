@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-29",
+  "mode": "llm",
+  "candidates": 72,
+  "overview": [
+    "[国内] 华为 nova 17 四款配色亮相，主打“肆意出彩”，提升高端手机差异化。",
+    "[国内] Motorola 预热 Razr Flex 27 折叠屏，以巨型苹果嘲讽 iPhone Duo，抢占折叠市场。",
+    "[国内] 腾讯混元发布 Hypa 物理世界智能体，展示通用 AI 向机器人操控的落地。",
+    "[国外] Honor 将推出宽幅折叠手机，配备硅碳电池，容量比 iPhone Duo 大 50%。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "三星首款头戴式无线耳机 Galaxy Studio 曝光",
+          "summary": "三星推出首款头戴式无线耳机 Galaxy Studio（型号 SM‑U700），提供米色与黑色两款配色，预计与 2027 年初的 Galaxy S27 系列同步发布。",
+          "link": "https://www.ithome.com/1/048/785.htm",
+          "comment": "进入高端音频市场，布局头戴式硬件生态。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品",
+          "summary": "LG Innotek 计划在 CES 2027 展示约 40 款 AI 物理产品，包括人形机器人、掌心摄像头等，凸显 AI 与硬件深度融合趋势。",
+          "link": "https://www.ithome.com/1/048/808.htm",
+          "comment": "强化 AI 机器人与感知硬件的产业链布局。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "腾讯混元发布物理世界智能体 Hypa",
+          "summary": "腾讯混元推出 Hypa（Hunyuan Physical Agent），基于 Hy4 大模型实现机器人操作能力，标志通用 AI 向实体世界的延伸。",
+          "link": "https://www.ithome.com/1/048/787.htm",
+          "comment": "为机器人行业提供可落地的通用 AI 解决方案。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Honor 宽幅折叠手机配备硅碳电池，容量比 iPhone Duo 大 50%",
+          "summary": "Honor 即将发布的宽幅折叠手机采用大容量硅碳电池，续航显著提升，预计在高端折叠市场形成差异化竞争。",
+          "link": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/",
+          "comment": "电池技术突破是折叠屏竞争的关键。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "摩托罗拉预热 Razr Flex 27 折叠屏手机",
+          "summary": "摩托罗拉发布 Razr Flex 27 折叠屏海报，以巨型红苹果调侃 iPhone Duo，暗示将推出更轻薄的折叠机型。",
+          "link": "https://www.ithome.com/1/048/823.htm",
+          "comment": "抢占折叠屏细分市场，强调轻薄与差异化。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为 nova 17 四款配色发布",
+          "summary": "华为 nova 17 推出全黑、白+浅粉、上金下蓝、上绿下红四种配色，宣传口号“肆意出彩”，定位年轻潮流用户。",
+          "link": "https://www.ithome.com/1/048/848.htm",
+          "comment": "通过配色与营销提升产品辨识度。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "vivo Pad FE 平板曝光",
+          "summary": "vivo Pad FE 将搭载紫光展锐 T7300 处理器，配 4GB 内存、15W 有线快充，定位中低端平板市场。",
+          "link": "https://www.ithome.com/1/048/816.htm",
+          "comment": "填补 vivo 在平板细分的空白。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "三星 Galaxy XCover 8 渲染图曝光",
+          "summary": "三星新款三防手机 Galaxy XCover 8 采用高通芯片，承诺 8 年 Android 系统更新，定位企业与户外用户。",
+          "link": "https://www.ithome.com/1/048/814.htm",
+          "comment": "强化企业级耐用机市场。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "华为 FreeClip 2 耳夹耳机匠心系列预热",
+          "summary": "华为董事何刚在微博预热 FreeClip 2 耳夹，充电盒采用细木镶嵌工艺，强调高端工艺与佩戴舒适。",
+          "link": "https://www.ithome.com/1/048/831.htm",
+          "comment": "在高端音频配件上打造差异化。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung One UI 9.5 将为照片添加内容凭证",
+          "summary": "三星 One UI 9.5 计划为每张照片生成内容凭证，实现拍摄到编辑全程可追溯，提升隐私与版权保护。",
+          "link": "https://www.ithome.com/1/048/820.htm",
+          "comment": "在手机摄影安全上做出创新。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "OpenAI Codex Cloud 新增 iPhone 实时预览功能",
+          "summary": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 实时预览，开发者可在手机上直接用自然语言编写并运行 App。",
+          "link": "https://www.ithome.com/1/048/818.htm",
+          "comment": "降低移动端开发门槛，促进 AI 编程生态。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Pixel Tag 成为最佳 Android 追踪器之一",
+          "summary": "Google 推出的 Pixel Tag 通过 Find Hub 网络实现精准定位，填补 Android 智能追踪器空白。",
+          "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "comment": "提升 Android 生态的硬件追踪能力。",
+          "source": "the-verge",
+          "region": "国外"
+        },
+        {
+          "title": "Talk softly and carry a smart ring? 六款新年语音录入配件",
+          "summary": "TechCrunch 报道六款新型语音录入硬件，包括智能戒指、键盘和耳机，聚焦低功耗、随身使用场景。",
+          "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+          "comment": "语音交互硬件进入日常配件化。",
+          "source": "techcrunch",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy Studio 耳机外观泄露",
+          "summary": "泄露的 Galaxy Studio 耳机外观与 Sony 热销机型相似，预计将于 2027 年初随 S27 系列发布。",
+          "link": "https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/",
+          "comment": "布局高端头戴式音频市场。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "三星新 200MP 摄像头传感器尺寸提升 40%",
+          "summary": "三星 ISOCELL HPU 采用 0.7µm 像素，尺寸达 1/1.1 英寸，比 Galaxy S26 Ultra 传感器大 40%，支持 360FPS 视频。",
+          "link": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+          "comment": "提升旗舰手机影像规格的关键技术。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "三星“安卓本”新线索：AI 键唤醒、文本拖放",
+          "summary": "三星笔记本电脑 Bixby 代码显示支持 AI 按键唤醒和文本拖放等功能，预示 Android 与 PC 融合。",
+          "link": "https://www.ithome.com/1/048/836.htm",
+          "comment": "探索跨平台 AI 交互新形态。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "三星首款头戴式无线耳机 Galaxy Studio 曝光",
+      "summary": "三星推出首款头戴式无线耳机 Galaxy Studio（型号 SM‑U700），提供米色与黑色两款配色，预计与 2027 年初的 Galaxy S27 系列同步发布。",
+      "link": "https://www.ithome.com/1/048/785.htm",
+      "comment": "进入高端音频市场，布局头戴式硬件生态。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品",
+      "summary": "LG Innotek 计划在 CES 2027 展示约 40 款 AI 物理产品，包括人形机器人、掌心摄像头等，凸显 AI 与硬件深度融合趋势。",
+      "link": "https://www.ithome.com/1/048/808.htm",
+      "comment": "强化 AI 机器人与感知硬件的产业链布局。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "腾讯混元发布物理世界智能体 Hypa",
+      "summary": "腾讯混元推出 Hypa（Hunyuan Physical Agent），基于 Hy4 大模型实现机器人操作能力，标志通用 AI 向实体世界的延伸。",
+      "link": "https://www.ithome.com/1/048/787.htm",
+      "comment": "为机器人行业提供可落地的通用 AI 解决方案。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Honor 宽幅折叠手机配备硅碳电池，容量比 iPhone Duo 大 50%",
+      "summary": "Honor 即将发布的宽幅折叠手机采用大容量硅碳电池，续航显著提升，预计在高端折叠市场形成差异化竞争。",
+      "link": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/",
+      "comment": "电池技术突破是折叠屏竞争的关键。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "摩托罗拉预热 Razr Flex 27 折叠屏手机",
+      "summary": "摩托罗拉发布 Razr Flex 27 折叠屏海报，以巨型红苹果调侃 iPhone Duo，暗示将推出更轻薄的折叠机型。",
+      "link": "https://www.ithome.com/1/048/823.htm",
+      "comment": "抢占折叠屏细分市场，强调轻薄与差异化。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为 nova 17 四款配色发布",
+      "summary": "华为 nova 17 推出全黑、白+浅粉、上金下蓝、上绿下红四种配色，宣传口号“肆意出彩”，定位年轻潮流用户。",
+      "link": "https://www.ithome.com/1/048/848.htm",
+      "comment": "通过配色与营销提升产品辨识度。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "vivo Pad FE 平板曝光",
+      "summary": "vivo Pad FE 将搭载紫光展锐 T7300 处理器，配 4GB 内存、15W 有线快充，定位中低端平板市场。",
+      "link": "https://www.ithome.com/1/048/816.htm",
+      "comment": "填补 vivo 在平板细分的空白。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "三星 Galaxy XCover 8 渲染图曝光",
+      "summary": "三星新款三防手机 Galaxy XCover 8 采用高通芯片，承诺 8 年 Android 系统更新，定位企业与户外用户。",
+      "link": "https://www.ithome.com/1/048/814.htm",
+      "comment": "强化企业级耐用机市场。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "华为 FreeClip 2 耳夹耳机匠心系列预热",
+      "summary": "华为董事何刚在微博预热 FreeClip 2 耳夹，充电盒采用细木镶嵌工艺，强调高端工艺与佩戴舒适。",
+      "link": "https://www.ithome.com/1/048/831.htm",
+      "comment": "在高端音频配件上打造差异化。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung One UI 9.5 将为照片添加内容凭证",
+      "summary": "三星 One UI 9.5 计划为每张照片生成内容凭证，实现拍摄到编辑全程可追溯，提升隐私与版权保护。",
+      "link": "https://www.ithome.com/1/048/820.htm",
+      "comment": "在手机摄影安全上做出创新。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "OpenAI Codex Cloud 新增 iPhone 实时预览功能",
+      "summary": "OpenAI 为 Codex Cloud 增加 iPhone/iPad 实时预览，开发者可在手机上直接用自然语言编写并运行 App。",
+      "link": "https://www.ithome.com/1/048/818.htm",
+      "comment": "降低移动端开发门槛，促进 AI 编程生态。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Pixel Tag 成为最佳 Android 追踪器之一",
+      "summary": "Google 推出的 Pixel Tag 通过 Find Hub 网络实现精准定位，填补 Android 智能追踪器空白。",
+      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "comment": "提升 Android 生态的硬件追踪能力。",
+      "source": "the-verge",
+      "region": "国外"
+    },
+    {
+      "title": "Talk softly and carry a smart ring? 六款新年语音录入配件",
+      "summary": "TechCrunch 报道六款新型语音录入硬件，包括智能戒指、键盘和耳机，聚焦低功耗、随身使用场景。",
+      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "comment": "语音交互硬件进入日常配件化。",
+      "source": "techcrunch",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy Studio 耳机外观泄露",
+      "summary": "泄露的 Galaxy Studio 耳机外观与 Sony 热销机型相似，预计将于 2027 年初随 S27 系列发布。",
+      "link": "https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/",
+      "comment": "布局高端头戴式音频市场。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "三星新 200MP 摄像头传感器尺寸提升 40%",
+      "summary": "三星 ISOCELL HPU 采用 0.7µm 像素，尺寸达 1/1.1 英寸，比 Galaxy S26 Ultra 传感器大 40%，支持 360FPS 视频。",
+      "link": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+      "comment": "提升旗舰手机影像规格的关键技术。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "三星“安卓本”新线索：AI 键唤醒、文本拖放",
+      "summary": "三星笔记本电脑 Bixby 代码显示支持 AI 按键唤醒和文本拖放等功能，预示 Android 与 PC 融合。",
+      "link": "https://www.ithome.com/1/048/836.htm",
+      "comment": "探索跨平台 AI 交互新形态。",
+      "source": "ithome",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 13.6
+}
