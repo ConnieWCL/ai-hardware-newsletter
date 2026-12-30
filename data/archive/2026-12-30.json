@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-30",
+  "mode": "llm",
+  "candidates": 78,
+  "overview": [
+    "[国内] 小米中折叠手机首发自研AI芯片玄戒 O3，定位高端旗舰。",
+    "[国内] 元点机器人实现首批5000台消费级人形机器人量产交付。",
+    "[国内] 华为Mate X8升级鸿蒙7.0，新增小艺伴随式AI功能。",
+    "[国内] vivo预告Y700 Pro Max，搭载第二代半固态电池，主打耐用科技。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "小米18 Fold首发自研AI芯片玄戒 O3",
+          "summary": "小米中折叠手机搭载自研AI芯片玄戒 O3，定位高端旗舰，起售价10999元。",
+          "link": "https://www.ithome.com/1/049/436.htm",
+          "comment": "展示中国在AI芯片自研上的突破。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "元点机器人实现5000台量产交付",
+          "summary": "Zeroth元点机器人在苏州完成首批5000台消费级人形机器人量产交付，标志行业规模化。",
+          "link": "https://www.ithome.com/1/049/430.htm",
+          "comment": "消费级人形机器人进入规模化商业化阶段。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "TechCrunch：六款新型语音记录配件",
+          "summary": "包括智能戒指、指环、耳机等多形态录音/转写硬件，面向新年市场。",
+          "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+          "comment": "体现AI语音交互硬件的多样化趋势。",
+          "source": "techcrunch",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为Mate X8鸿蒙7.0升级",
+          "summary": "Mate X8推送8.11GB升级包，新增小艺伴随式AI，提升相机回看与AI交互。",
+          "link": "https://www.ithome.com/1/049/417.htm",
+          "comment": "鸿蒙生态继续深化AI功能。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "vivo Y700 Pro Max耐用科技旗舰",
+          "summary": "vivo预告新机Y700 Pro Max，配备第二代半固态电池、微晶玻璃等五大耐用技术。",
+          "link": "https://www.ithome.com/1/049/466.htm",
+          "comment": "聚焦长续航与抗摔，迎合商务与户外用户。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Samsung Galaxy Buds系列助听功能更新",
+          "summary": "美国市场的Galaxy Buds3 Pro/4 Pro新增助听、听力测试与噪声保护功能，获FDA批准。",
+          "link": "https://www.ithome.com/1/049/457.htm",
+          "comment": "耳机向健康设备跨界，提升用户粘性。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung与TechWing合作研发内存挑拣机器人",
+          "summary": "三星携手TechWing开发新一代内存测试分选机，打破Semes二十年垄断。",
+          "link": "https://www.ithome.com/1/049/456.htm",
+          "comment": "供应链创新或提升内存良率与成本。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Honor宽折叠手机采用硅碳大电池",
+          "summary": "泄露称Honor即将推出的宽折叠手机使用硅碳电池，容量比iPhone Duo大50%。",
+          "link": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/",
+          "comment": "新型电池技术提升折叠机续航竞争力。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy S27首发200MP摄像头传感器",
+          "summary": "三星最新200MP ISOCELL HPU传感器尺寸提升40%，支持360FPS视频。",
+          "link": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+          "comment": "高像素传感器将推动手机摄影新标杆。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "英特尔Nova Lake第六代NPU升级",
+          "summary": "Nova Lake（酷睿Ultra 4000）第六代NPU将支持50MHz超频，算力提升近5倍。",
+          "link": "https://www.ithome.com/1/049/461.htm",
+          "comment": "本土CPU在AI算力上迎来突破。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "微软SMAT多智能体协作框架发布",
+          "summary": "微软亚洲研究院联合高校提出SMAT框架，提升AI智能体自组织与任务分配能力。",
+          "link": "https://www.ithome.com/1/049/480.htm",
+          "comment": "为大规模AI系统提供底层编排方案。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "小米18 Fold首发自研AI芯片玄戒 O3",
+      "summary": "小米中折叠手机搭载自研AI芯片玄戒 O3，定位高端旗舰，起售价10999元。",
+      "link": "https://www.ithome.com/1/049/436.htm",
+      "comment": "展示中国在AI芯片自研上的突破。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "元点机器人实现5000台量产交付",
+      "summary": "Zeroth元点机器人在苏州完成首批5000台消费级人形机器人量产交付，标志行业规模化。",
+      "link": "https://www.ithome.com/1/049/430.htm",
+      "comment": "消费级人形机器人进入规模化商业化阶段。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "TechCrunch：六款新型语音记录配件",
+      "summary": "包括智能戒指、指环、耳机等多形态录音/转写硬件，面向新年市场。",
+      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "comment": "体现AI语音交互硬件的多样化趋势。",
+      "source": "techcrunch",
+      "region": "国外"
+    },
+    {
+      "title": "华为Mate X8鸿蒙7.0升级",
+      "summary": "Mate X8推送8.11GB升级包，新增小艺伴随式AI，提升相机回看与AI交互。",
+      "link": "https://www.ithome.com/1/049/417.htm",
+      "comment": "鸿蒙生态继续深化AI功能。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "vivo Y700 Pro Max耐用科技旗舰",
+      "summary": "vivo预告新机Y700 Pro Max，配备第二代半固态电池、微晶玻璃等五大耐用技术。",
+      "link": "https://www.ithome.com/1/049/466.htm",
+      "comment": "聚焦长续航与抗摔，迎合商务与户外用户。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Samsung Galaxy Buds系列助听功能更新",
+      "summary": "美国市场的Galaxy Buds3 Pro/4 Pro新增助听、听力测试与噪声保护功能，获FDA批准。",
+      "link": "https://www.ithome.com/1/049/457.htm",
+      "comment": "耳机向健康设备跨界，提升用户粘性。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung与TechWing合作研发内存挑拣机器人",
+      "summary": "三星携手TechWing开发新一代内存测试分选机，打破Semes二十年垄断。",
+      "link": "https://www.ithome.com/1/049/456.htm",
+      "comment": "供应链创新或提升内存良率与成本。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Honor宽折叠手机采用硅碳大电池",
+      "summary": "泄露称Honor即将推出的宽折叠手机使用硅碳电池，容量比iPhone Duo大50%。",
+      "link": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/",
+      "comment": "新型电池技术提升折叠机续航竞争力。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy S27首发200MP摄像头传感器",
+      "summary": "三星最新200MP ISOCELL HPU传感器尺寸提升40%，支持360FPS视频。",
+      "link": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+      "comment": "高像素传感器将推动手机摄影新标杆。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "英特尔Nova Lake第六代NPU升级",
+      "summary": "Nova Lake（酷睿Ultra 4000）第六代NPU将支持50MHz超频，算力提升近5倍。",
+      "link": "https://www.ithome.com/1/049/461.htm",
+      "comment": "本土CPU在AI算力上迎来突破。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "微软SMAT多智能体协作框架发布",
+      "summary": "微软亚洲研究院联合高校提出SMAT框架，提升AI智能体自组织与任务分配能力。",
+      "link": "https://www.ithome.com/1/049/480.htm",
+      "comment": "为大规模AI系统提供底层编排方案。",
+      "source": "ithome",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 13.0
+}
