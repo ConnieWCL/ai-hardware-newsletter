@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-31",
+  "mode": "llm",
+  "candidates": 82,
+  "overview": [
+    "[国内] 华为 nova 17 超能版搭载 12100mAh 巨鲸电池，开启预订，凸显超长续航布局。",
+    "[国内] 华为 Mate XT 首批三折叠机型获 HarmonyOS 7.0.0.130 升级，新增 AI 快捷栏。",
+    "[国内] 华为 nova 17 标准版曝光四色机身，1 月 5 日正式发布。",
+    "[国外] Motorola Razr Flex 采用奇特的 Qi2 无线充电布局，引发配件泄漏热议。"
+  ],
+  "sections": [
+    {
+      "name": "国内 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为 nova 17 超能版手机预订开启，配备 12100mAh 巨鲸电池",
+          "summary": "华为 nova 17 超能版于 12 月 31 日开启预订，搭载业界最大 12100mAh 电池，主打超长续航与强防护。",
+          "link": "https://www.ithome.com/1/050/091.htm",
+          "comment": "大容量电池或成为高功耗 AI 应用的硬件支撑点。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级",
+          "summary": "升级后新增 AI 快捷栏、智感畅行模式及三分屏窗口，提升折叠机多任务体验。",
+          "link": "https://www.ithome.com/1/050/057.htm",
+          "comment": "系统层面的 AI 集成显示华为在软硬件协同上的持续投入。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "华为 nova 17 标准版四色机身曝光，1 月 5 日发布",
+          "summary": "官方公布 nova 17 标准版四种配色，定位中高端市场，预计搭载新一代麒麟芯片。",
+          "link": "https://www.ithome.com/1/050/048.htm",
+          "comment": "多彩设计有助于提升年轻用户的品牌吸引力。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外 · 新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Motorola Razr Flex 的奇特 Qi2 充电位置在配件泄漏中曝光",
+          "summary": "Razr Flex 采用不对称的 Qi2 无线充电布局，引发配件厂商提前推出专用保护壳。",
+          "link": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+          "comment": "创新的充电布局可能提升折叠机的结构完整性。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Samsung Galaxy S27 预计 2 月中旬发布，继续布局高端折叠市场",
+          "summary": "泄漏信息显示 Galaxy S27 将于 2 月中旬亮相，配备更轻薄折叠屏和升级摄像模组。",
+          "link": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+          "comment": "三星在折叠屏技术上保持高频迭代，抢占高端用户。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy Watch HRV 读取错误 bug 将在下轮 OTA 中修复",
+          "summary": "三星确认部分 Galaxy Watch 机型的心率变异性（HRV）数据异常，已准备修复补丁。",
+          "link": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+          "comment": "健康监测的可靠性仍是可穿戴设备竞争关键。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy S28 Ultra 将搭载重大远摄摄像头升级",
+          "summary": "新泄漏显示 S28 Ultra 采用更大光圈远摄镜头，提升夜间变焦表现，预计 2027 年发布。",
+          "link": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
+          "comment": "高像素远摄是三星对抗苹果 Pro 系列的核心武器。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy Buds Pro 系列更新加入助听器支持功能",
+          "summary": "三星为 Galaxy Buds 4 Pro 与 3 Pro 推出 FDA 认证的助听器模式，提升听障用户体验。",
+          "link": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+          "comment": "跨界功能拓展了消费级耳机的使用场景。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Galaxy S28 Ultra 可能首发 200MP 变焦摄像头",
+          "summary": "据 Android Authority 报道，S28 Ultra 计划在 2028 年推出 200MP 超高像素摄像头，实现 10 倍光学变焦。",
+          "link": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
+          "comment": "极限像素布局显示三星在硬件极限上的持续投入。",
+          "source": "androidauthority",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "国产大模型企业推进芯片适配，智谱等将发布好消息",
+          "summary": "国内大模型公司正加速适配国产 AI 芯片，近期有望公布合作成果。",
+          "link": "https://www.ithome.com/1/050/053.htm",
+          "comment": "芯片本土化将降低模型部署成本，提升国产 AI 竞争力。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "字节 TRAE Agent Team 支持本地运行，直连文件与多设备",
+          "summary": "字节宣布 TRAE Agent 可本地访问文件、工具并连接多台电脑，提升开发协同效率。",
+          "link": "https://www.ithome.com/1/050/050.htm",
+          "comment": "本地化能力对 AI 开发者的算力调度尤为重要。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "华为 nova 17 超能版手机预订开启，配备 12100mAh 巨鲸电池",
+      "summary": "华为 nova 17 超能版于 12 月 31 日开启预订，搭载业界最大 12100mAh 电池，主打超长续航与强防护。",
+      "link": "https://www.ithome.com/1/050/091.htm",
+      "comment": "大容量电池或成为高功耗 AI 应用的硬件支撑点。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级",
+      "summary": "升级后新增 AI 快捷栏、智感畅行模式及三分屏窗口，提升折叠机多任务体验。",
+      "link": "https://www.ithome.com/1/050/057.htm",
+      "comment": "系统层面的 AI 集成显示华为在软硬件协同上的持续投入。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "华为 nova 17 标准版四色机身曝光，1 月 5 日发布",
+      "summary": "官方公布 nova 17 标准版四种配色，定位中高端市场，预计搭载新一代麒麟芯片。",
+      "link": "https://www.ithome.com/1/050/048.htm",
+      "comment": "多彩设计有助于提升年轻用户的品牌吸引力。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Motorola Razr Flex 的奇特 Qi2 充电位置在配件泄漏中曝光",
+      "summary": "Razr Flex 采用不对称的 Qi2 无线充电布局，引发配件厂商提前推出专用保护壳。",
+      "link": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+      "comment": "创新的充电布局可能提升折叠机的结构完整性。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Samsung Galaxy S27 预计 2 月中旬发布，继续布局高端折叠市场",
+      "summary": "泄漏信息显示 Galaxy S27 将于 2 月中旬亮相，配备更轻薄折叠屏和升级摄像模组。",
+      "link": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+      "comment": "三星在折叠屏技术上保持高频迭代，抢占高端用户。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy Watch HRV 读取错误 bug 将在下轮 OTA 中修复",
+      "summary": "三星确认部分 Galaxy Watch 机型的心率变异性（HRV）数据异常，已准备修复补丁。",
+      "link": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+      "comment": "健康监测的可靠性仍是可穿戴设备竞争关键。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy S28 Ultra 将搭载重大远摄摄像头升级",
+      "summary": "新泄漏显示 S28 Ultra 采用更大光圈远摄镜头，提升夜间变焦表现，预计 2027 年发布。",
+      "link": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
+      "comment": "高像素远摄是三星对抗苹果 Pro 系列的核心武器。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy Buds Pro 系列更新加入助听器支持功能",
+      "summary": "三星为 Galaxy Buds 4 Pro 与 3 Pro 推出 FDA 认证的助听器模式，提升听障用户体验。",
+      "link": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "comment": "跨界功能拓展了消费级耳机的使用场景。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Galaxy S28 Ultra 可能首发 200MP 变焦摄像头",
+      "summary": "据 Android Authority 报道，S28 Ultra 计划在 2028 年推出 200MP 超高像素摄像头，实现 10 倍光学变焦。",
+      "link": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
+      "comment": "极限像素布局显示三星在硬件极限上的持续投入。",
+      "source": "androidauthority",
+      "region": "国外"
+    },
+    {
+      "title": "国产大模型企业推进芯片适配，智谱等将发布好消息",
+      "summary": "国内大模型公司正加速适配国产 AI 芯片，近期有望公布合作成果。",
+      "link": "https://www.ithome.com/1/050/053.htm",
+      "comment": "芯片本土化将降低模型部署成本，提升国产 AI 竞争力。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "字节 TRAE Agent Team 支持本地运行，直连文件与多设备",
+      "summary": "字节宣布 TRAE Agent 可本地访问文件、工具并连接多台电脑，提升开发协同效率。",
+      "link": "https://www.ithome.com/1/050/050.htm",
+      "comment": "本地化能力对 AI 开发者的算力调度尤为重要。",
+      "source": "ithome",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 56.4
+}
