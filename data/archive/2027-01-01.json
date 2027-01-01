@@ -1,0 +1,175 @@
+{
+  "date": "2027-01-01",
+  "mode": "llm",
+  "candidates": 58,
+  "overview": [
+    "[国内] 华为FreeClip 2 典藏版耳机推出晨曦金配色，最高可享378元补贴。",
+    "[国内] vivo 20000mAh 线数显充电宝开售，33W/66W 两档快充，限时价189元起。",
+    "[国内] 闪极 Mini3 口红充电宝预售，4400mAh+22.5W，首发价199元。",
+    "[国外] 三星 Galaxy Z Fold9 可能恢复 S Pen 手写功能，预计2027年发布。"
+  ],
+  "sections": [
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "华为 FreeClip 2 典藏版耳机全新配色“晨曦金”上市",
+          "summary": "华为推出 FreeClip 2 典藏版耳机晨曦金配色，售价1499元，最高可获378元补贴，定位高端真无线耳机。",
+          "link": "https://www.ithome.com/1/050/691.htm",
+          "comment": "华为继续布局高端音频市场，补贴策略提升性价比。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "vivo 20000mAh 线数显充电宝正式开售",
+          "summary": "vivo 新品 20000mAh 充电宝提供 33W 与 66W 两档快充，官方售价199元，限时优惠价189元，主打大容量与便携。",
+          "link": "https://www.ithome.com/1/050/694.htm",
+          "comment": "抢占后疫情移动电源市场，价格竞争力明显。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "闪极 Mini3 口红充电宝开启预售",
+          "summary": "闪极推出 4400mAh Mini3 口红形移动电源，支持 22.5W 快充，首发价199元，定位时尚轻量用户。",
+          "link": "https://www.ithome.com/1/050/650.htm",
+          "comment": "小容量快充产品填补细分市场需求。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "三星 Galaxy Z Fold9 可能恢复 S Pen 手写笔",
+          "summary": "据 ZDNet Korea 报道，Galaxy Z Fold9 将重新支持 S Pen 手写功能，预计2027年发布，强化生产力场景。",
+          "link": "https://www.ithome.com/1/050/678.htm",
+          "comment": "S Pen 回归有望提升折叠机的差异化竞争力。",
+          "source": "ithome",
+          "region": "国外"
+        },
+        {
+          "title": "Motorola Razr Flex 奇特 Qi2 充电布局泄漏",
+          "summary": "泄漏图片显示 Razr Flex 采用非传统的 Qi2 无线充电位置，配件方案已曝光，预计将于2027年发布。",
+          "link": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+          "comment": "创新充电布局或提升折叠手机的使用便利性。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "三星 Galaxy S27 预计二月中旬发布",
+          "summary": "泄漏信息称 Galaxy S27 将于2027年2月中旬发布，重点在更高效能芯片和摄像头升级。",
+          "link": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+          "comment": "S系列继续保持高端旗舰路线。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "Honor 将在 MWC2027 首秀宽折叠 Magic V7",
+          "summary": "Honor 确认其首款宽折叠手机 Magic V7 将在2027年MWC亮相，定位商务高端，采用更宽屏幕比例。",
+          "link": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+          "comment": "宽折叠是对传统竖向折叠的差异化尝试。",
+          "source": "9to5google",
+          "region": "国外"
+        },
+        {
+          "title": "三星 Galaxy Watch HRV 读取错误修复",
+          "summary": "三星确认部分 Galaxy Watch 设备 HRV 数据异常，将通过后续 OTA 更新修复，影响 One UI 9 版本。",
+          "link": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+          "comment": "及时修复提升用户健康监测信任度。",
+          "source": "9to5google",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "SpaceX 推出 Grok 5 AI 模型",
+          "summary": "SpaceX 向 Ultra 订阅用户开放 Grok 5 测试版，首次回复速度提升约60%，展示在轨 AI 计算潜力。",
+          "link": "http://www.geekpark.net/news/376244",
+          "comment": "在轨 AI 加速模型推理，或为卫星边缘计算打开新局面。",
+          "source": "geekpark",
+          "region": "国外"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "华为 FreeClip 2 典藏版耳机全新配色“晨曦金”上市",
+      "summary": "华为推出 FreeClip 2 典藏版耳机晨曦金配色，售价1499元，最高可获378元补贴，定位高端真无线耳机。",
+      "link": "https://www.ithome.com/1/050/691.htm",
+      "comment": "华为继续布局高端音频市场，补贴策略提升性价比。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "vivo 20000mAh 线数显充电宝正式开售",
+      "summary": "vivo 新品 20000mAh 充电宝提供 33W 与 66W 两档快充，官方售价199元，限时优惠价189元，主打大容量与便携。",
+      "link": "https://www.ithome.com/1/050/694.htm",
+      "comment": "抢占后疫情移动电源市场，价格竞争力明显。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "闪极 Mini3 口红充电宝开启预售",
+      "summary": "闪极推出 4400mAh Mini3 口红形移动电源，支持 22.5W 快充，首发价199元，定位时尚轻量用户。",
+      "link": "https://www.ithome.com/1/050/650.htm",
+      "comment": "小容量快充产品填补细分市场需求。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "三星 Galaxy Z Fold9 可能恢复 S Pen 手写笔",
+      "summary": "据 ZDNet Korea 报道，Galaxy Z Fold9 将重新支持 S Pen 手写功能，预计2027年发布，强化生产力场景。",
+      "link": "https://www.ithome.com/1/050/678.htm",
+      "comment": "S Pen 回归有望提升折叠机的差异化竞争力。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "Motorola Razr Flex 奇特 Qi2 充电布局泄漏",
+      "summary": "泄漏图片显示 Razr Flex 采用非传统的 Qi2 无线充电位置，配件方案已曝光，预计将于2027年发布。",
+      "link": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+      "comment": "创新充电布局或提升折叠手机的使用便利性。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "三星 Galaxy S27 预计二月中旬发布",
+      "summary": "泄漏信息称 Galaxy S27 将于2027年2月中旬发布，重点在更高效能芯片和摄像头升级。",
+      "link": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+      "comment": "S系列继续保持高端旗舰路线。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "Honor 将在 MWC2027 首秀宽折叠 Magic V7",
+      "summary": "Honor 确认其首款宽折叠手机 Magic V7 将在2027年MWC亮相，定位商务高端，采用更宽屏幕比例。",
+      "link": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+      "comment": "宽折叠是对传统竖向折叠的差异化尝试。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "三星 Galaxy Watch HRV 读取错误修复",
+      "summary": "三星确认部分 Galaxy Watch 设备 HRV 数据异常，将通过后续 OTA 更新修复，影响 One UI 9 版本。",
+      "link": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+      "comment": "及时修复提升用户健康监测信任度。",
+      "source": "9to5google",
+      "region": "国外"
+    },
+    {
+      "title": "SpaceX 推出 Grok 5 AI 模型",
+      "summary": "SpaceX 向 Ultra 订阅用户开放 Grok 5 测试版，首次回复速度提升约60%，展示在轨 AI 计算潜力。",
+      "link": "http://www.geekpark.net/news/376244",
+      "comment": "在轨 AI 加速模型推理，或为卫星边缘计算打开新局面。",
+      "source": "geekpark",
+      "region": "国外"
+    }
+  ],
+  "elapsed_sec": 12.9
+}
