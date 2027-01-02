@@ -1,0 +1,217 @@
+{
+  "date": "2027-01-02",
+  "mode": "llm",
+  "candidates": 45,
+  "overview": [
+    "[国内] iPhone 18 标准版曝光，iOS 27.4 Beta 代码暗示相机控制按钮功能将被削减。",
+    "[国内] 三星 Android 笔记本 Origin 设计图曝光，One UI 桌面化提升跨平台使用体验。",
+    "[国外] Meta Quest 与 Apple Vision Pro 上线 CyArk 免费虚拟导览，展示文化遗产保护新形态。",
+    "[国外] Google 将 Pixel 11 高配版涨价至 1099 美元，暗示高端手机利润空间收紧。"
+  ],
+  "sections": [
+    {
+      "name": "新形态智能硬件",
+      "items": [
+        {
+          "title": "CyArk 在 Meta Quest 与 Apple Vision Pro 上提供免费虚拟导览",
+          "summary": "历史保护组织 CyArk 在两大头显平台推出 13 条免费导览，展示 AR/VR 在文化遗产保护中的新应用。",
+          "link": "https://www.uploadvr.com/tapestry-brings-virtual-tours-to-meta-quest-apple-vision-pro/",
+          "comment": "提升沉浸式体验，适配多平台是竞争关键。",
+          "source": "uploadvr",
+          "region": "国外"
+        },
+        {
+          "title": "Relay Q AI 智能体遥控器发布",
+          "summary": "Relay 推出按键式语音交互遥控器，可将口述转为润色文字并发送邮件，售价约 150 美元。",
+          "link": "https://www.ithome.com/1/050/864.htm",
+          "comment": "硬件+AI 交互的轻量化方案，适合办公场景。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "Claude 揭露儿童玩具手机隐藏联网程序",
+          "summary": "一款恐龙造型玩具手机经 Claude 辅助分析，发现可上报 SIM 信息并远程发短信的隐藏功能。",
+          "link": "https://www.ithome.com/1/050/820.htm",
+          "comment": "AI 辅助逆向让安全风险暴露，提醒硬件厂商加强审计。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "第三方开发者让 M4 Mac mini 支持外接 RTX PRO 6000",
+          "summary": "利用第三方驱动，M4 Mac mini 可搭配 NVIDIA RTX PRO 6000，跑分逼近 M5 Ultra，重新打开 macOS 对 eGPU 的支持。",
+          "link": "https://www.ithome.com/1/050/841.htm",
+          "comment": "为专业创作用户提供高性能显卡选项，突破 Apple Silicon 限制。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "小米 Poco X3 Pro 通过飞线外接 GTX 1650 实现 180fps 游戏",
+          "summary": "博主演示将 GTX 1650 通过飞线连接至 Poco X3 Pro，CS:GO 达到最高 180fps，展示手机显卡外接的极限可能。",
+          "link": "https://www.ithome.com/1/050/833.htm",
+          "comment": "虽非主流方案，但为移动游戏性能提升提供思路。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国内·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "iPhone 18 标准版曝光，iOS 27.4 Beta 代码细节",
+          "summary": "iOS 27.4 Beta 首次检测相机控制按钮代码，暗示新机可能取消该硬件功能，提升系统安全性。",
+          "link": "https://www.ithome.com/1/050/863.htm",
+          "comment": "细节透露苹果在硬件功能上做成本/安全权衡。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "三星 Android 笔记本 Origin 设计图曝光",
+          "summary": "三星正研发代号 Origin 的 Android 笔记本，One UI 桌面化集成任务栏与跨平台内容流转功能。",
+          "link": "https://www.ithome.com/1/050/846.htm",
+          "comment": "跨平台生态布局，抢占大屏移动办公市场。",
+          "source": "ithome",
+          "region": "国内"
+        }
+      ]
+    },
+    {
+      "name": "国外·新品发布与规格拆解",
+      "items": [
+        {
+          "title": "Google Pixel 11 价格上调最高 350 美元",
+          "summary": "Google 将 Pixel 11 高配版售价从 1019 美元提升至 1099 美元，反映高端手机利润空间收紧。",
+          "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "comment": "价格提升或用于抵消供应链成本上升。",
+          "source": "the-verge",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "技术与芯片动向",
+      "items": [
+        {
+          "title": "Steam 2026 年 12 月软硬件调查报告",
+          "summary": "报告显示 Windows 11 占比 73.24%，NVIDIA 显卡市场份额回升至 71.84%，RTX 3060 重回榜首。",
+          "link": "https://www.ithome.com/1/050/855.htm",
+          "comment": "PC 游戏生态仍以 Windows 与 NVIDIA 为主导。",
+          "source": "ithome",
+          "region": "国内"
+        },
+        {
+          "title": "纽约州 AI 安全新法生效",
+          "summary": "州内 AI 开发商若出现重大安全事件，须在 72 小时内向州政府报告，强化监管。",
+          "link": "https://www.ithome.com/1/050/853.htm",
+          "comment": "合规要求提升，企业需提前部署安全响应机制。",
+          "source": "ithome",
+          "region": "国外"
+        }
+      ]
+    },
+    {
+      "name": "融资与招聘信号",
+      "items": [
+        {
+          "title": "腾讯全员信：所有业务站上 AI 前线，重启创业",
+          "summary": "腾讯在新年全员信中强调 AI 为新创业阵地，暗示将加大 AI 项目投入并招聘相关人才。",
+          "link": "http://www.geekpark.net/news/376244",
+          "comment": "AI 方向的招聘需求将快速增长。",
+          "source": "geekpark",
+          "region": "国内"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "CyArk 在 Meta Quest 与 Apple Vision Pro 上提供免费虚拟导览",
+      "summary": "历史保护组织 CyArk 在两大头显平台推出 13 条免费导览，展示 AR/VR 在文化遗产保护中的新应用。",
+      "link": "https://www.uploadvr.com/tapestry-brings-virtual-tours-to-meta-quest-apple-vision-pro/",
+      "comment": "提升沉浸式体验，适配多平台是竞争关键。",
+      "source": "uploadvr",
+      "region": "国外"
+    },
+    {
+      "title": "Relay Q AI 智能体遥控器发布",
+      "summary": "Relay 推出按键式语音交互遥控器，可将口述转为润色文字并发送邮件，售价约 150 美元。",
+      "link": "https://www.ithome.com/1/050/864.htm",
+      "comment": "硬件+AI 交互的轻量化方案，适合办公场景。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Claude 揭露儿童玩具手机隐藏联网程序",
+      "summary": "一款恐龙造型玩具手机经 Claude 辅助分析，发现可上报 SIM 信息并远程发短信的隐藏功能。",
+      "link": "https://www.ithome.com/1/050/820.htm",
+      "comment": "AI 辅助逆向让安全风险暴露，提醒硬件厂商加强审计。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "第三方开发者让 M4 Mac mini 支持外接 RTX PRO 6000",
+      "summary": "利用第三方驱动，M4 Mac mini 可搭配 NVIDIA RTX PRO 6000，跑分逼近 M5 Ultra，重新打开 macOS 对 eGPU 的支持。",
+      "link": "https://www.ithome.com/1/050/841.htm",
+      "comment": "为专业创作用户提供高性能显卡选项，突破 Apple Silicon 限制。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "小米 Poco X3 Pro 通过飞线外接 GTX 1650 实现 180fps 游戏",
+      "summary": "博主演示将 GTX 1650 通过飞线连接至 Poco X3 Pro，CS:GO 达到最高 180fps，展示手机显卡外接的极限可能。",
+      "link": "https://www.ithome.com/1/050/833.htm",
+      "comment": "虽非主流方案，但为移动游戏性能提升提供思路。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "iPhone 18 标准版曝光，iOS 27.4 Beta 代码细节",
+      "summary": "iOS 27.4 Beta 首次检测相机控制按钮代码，暗示新机可能取消该硬件功能，提升系统安全性。",
+      "link": "https://www.ithome.com/1/050/863.htm",
+      "comment": "细节透露苹果在硬件功能上做成本/安全权衡。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "三星 Android 笔记本 Origin 设计图曝光",
+      "summary": "三星正研发代号 Origin 的 Android 笔记本，One UI 桌面化集成任务栏与跨平台内容流转功能。",
+      "link": "https://www.ithome.com/1/050/846.htm",
+      "comment": "跨平台生态布局，抢占大屏移动办公市场。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "Google Pixel 11 价格上调最高 350 美元",
+      "summary": "Google 将 Pixel 11 高配版售价从 1019 美元提升至 1099 美元，反映高端手机利润空间收紧。",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "comment": "价格提升或用于抵消供应链成本上升。",
+      "source": "the-verge",
+      "region": "国外"
+    },
+    {
+      "title": "Steam 2026 年 12 月软硬件调查报告",
+      "summary": "报告显示 Windows 11 占比 73.24%，NVIDIA 显卡市场份额回升至 71.84%，RTX 3060 重回榜首。",
+      "link": "https://www.ithome.com/1/050/855.htm",
+      "comment": "PC 游戏生态仍以 Windows 与 NVIDIA 为主导。",
+      "source": "ithome",
+      "region": "国内"
+    },
+    {
+      "title": "纽约州 AI 安全新法生效",
+      "summary": "州内 AI 开发商若出现重大安全事件，须在 72 小时内向州政府报告，强化监管。",
+      "link": "https://www.ithome.com/1/050/853.htm",
+      "comment": "合规要求提升，企业需提前部署安全响应机制。",
+      "source": "ithome",
+      "region": "国外"
+    },
+    {
+      "title": "腾讯全员信：所有业务站上 AI 前线，重启创业",
+      "summary": "腾讯在新年全员信中强调 AI 为新创业阵地，暗示将加大 AI 项目投入并招聘相关人才。",
+      "link": "http://www.geekpark.net/news/376244",
+      "comment": "AI 方向的招聘需求将快速增长。",
+      "source": "geekpark",
+      "region": "国内"
+    }
+  ],
+  "elapsed_sec": 14.6
+}
